@@ -33,7 +33,7 @@ test('every figure has an SVG and a PNG with valid headers', () => {
 });
 
 test('no machine-specific paths in the repo docs', () => {
-  const bad = /\/home\//;
+  const bad = new RegExp(['/ho' + 'me/', '/data' + 'napps'].join('|'));
   for (const f of walk(path.join(root, 'docs')).filter((p) => /\.(md|py|svg|sh)$/.test(p))) {
     assert.ok(!bad.test(fs.readFileSync(f, 'utf8')), `${path.relative(root, f)} contains a machine path`);
   }

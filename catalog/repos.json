@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "handbook": "https://github.com/bsommers/game-factory-handbook",
+  "note": "local paths are relative to HANDBOOK_SRC_ROOT (default: the parent directory of the handbook checkout). github is null when the repo is not on GitHub.",
+  "repos": [
+    {
+      "id": "game-factory",
+      "github": "https://github.com/bsommers/game-factory",
+      "local": "game-factory",
+      "role": "game-tool",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Capability registry, CLI/HTTP/MCP surfaces, kits, skills and the web/Godot scaffolds every game is built from.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "docs/SURFACES.md",
+        "docs/KITS.md",
+        "docs/FACTORY-TOOLS.md",
+        "docs/LEARNINGS.md",
+        "docs/GUIDE.md",
+        "docs/CHECKPOINT.md"
+      ],
+      "handbook_page": "handbook/02-repos/game-factory.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "game-pipeline",
+      "github": null,
+      "local": "game-pipeline",
+      "role": "pipeline",
+      "status": "active",
+      "visibility": "unpublished",
+      "summary": "YAML-manifest asset pipeline: cached, cost-capped stages from reference art to models, environments, audio and video.",
+      "docs": [
+        "README.md",
+        "docs/LEARNINGS.md",
+        "docs/CHECKPOINT.md"
+      ],
+      "handbook_page": "handbook/02-repos/game-pipeline.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "audio-build-subsys",
+      "github": "https://github.com/bsommers/audio-build-subsys",
+      "local": "audio-build-subsys",
+      "role": "audio",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Music, SFX and speech builds from a TOML manifest with cost previews, sidecar provenance and a lock file.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "docs/quickstart.md",
+        "docs/architecture.md",
+        "docs/README.md"
+      ],
+      "handbook_page": "handbook/02-repos/audio-build-subsys.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "ai-audio-pipeline",
+      "github": "https://github.com/bsommers/ai-audio-pipeline",
+      "local": "ai-audio-pipeline",
+      "role": "audio",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Lyria-powered game audio: stems, loop crossfades, sync verification and non-destructive Godot wiring via CLI and MCP.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "docs/architecture.md",
+        "docs/running.md"
+      ],
+      "handbook_page": "handbook/02-repos/ai-audio-pipeline.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "gantt-swarm-tracker",
+      "github": "https://github.com/bsommers/gantt-swarm-tracker",
+      "local": "../gantt-swarm-tracker",
+      "role": "tracking",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Zero-dependency swarm tracker: Gantt dashboard, agent cards, token and cost analytics over the .tracker/ protocol.",
+      "docs": [
+        "README.md",
+        "PROTOCOL.md"
+      ],
+      "handbook_page": "handbook/02-repos/gantt-swarm-tracker.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "plane-sync",
+      "github": "https://github.com/bsommers/plane-sync",
+      "local": "../plane-sync",
+      "role": "tracking",
+      "status": "active",
+      "visibility": "private",
+      "summary": "Keeps a self-hosted Plane project-management instance in sync with git, agent and GitHub activity.",
+      "docs": [
+        "README.md",
+        "RUNNING.md",
+        "docs/CHECKPOINT.md"
+      ],
+      "handbook_page": "handbook/02-repos/plane-sync.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "ontology-graph-visualizer",
+      "github": "https://github.com/bsommers/ontology-graph-visualizer",
+      "local": "../graphics/ontology-graph-visualizer",
+      "role": "ontology",
+      "status": "active",
+      "visibility": "public",
+      "summary": "3D four-tier ontology visualizer and authoring studio; its Scene IR is the export target of FLX vocab packs.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "docs/architecture.md",
+        "docs/SPEC.md"
+      ],
+      "handbook_page": "handbook/02-repos/ontology-graph-visualizer.md",
+      "expects_backlink": false
+    },
+    {
+      "id": "ontologic",
+      "github": "https://github.com/bsommers/OntoLogic",
+      "local": "../ontology/OntoLogic",
+      "role": "ontology",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Haskell first-order-logic DSL that compiles one ontology into OWL, SHACL, JSON Schema and code; later target for FLX core vocab.",
+      "docs": [
+        "README.md",
+        "docs/purpose.md",
+        "docs/user-guide/quickstart.md"
+      ],
+      "handbook_page": "handbook/02-repos/ontologic.md",
+      "expects_backlink": false
+    },
+    {
+      "id": "shinobi-rx",
+      "github": "https://github.com/bsommers/shinobi-rx",
+      "local": "Shinobi-Rx/shinobi-rx",
+      "role": "game",
+      "status": "released",
+      "visibility": "public",
+      "summary": "Mams Club: Shinobi Rx - 3D cyber-shinobi stealth on Godot 4.7 (Sagano bamboo and Kurogane castle missions).",
+      "docs": [
+        "README.md",
+        "docs/TESTING.md",
+        "spec.md",
+        "plan.md"
+      ],
+      "handbook_page": "handbook/02-repos/shinobi-rx.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "pallet-runner",
+      "github": "https://github.com/bsommers/pallet-runner",
+      "local": "Shinobi-Rx/pallet-runner",
+      "role": "game",
+      "status": "released",
+      "visibility": "public",
+      "summary": "High-Rack Havoc - zero-dependency web Canvas2D warehouse arcade companion, playable on GitHub Pages.",
+      "docs": [
+        "README.md",
+        "docs/TESTING.md",
+        "docs/architecture.md",
+        "spec.md"
+      ],
+      "handbook_page": "handbook/02-repos/pallet-runner.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "shinobi-rx-assets",
+      "github": "https://github.com/bsommers/shinobi-rx-assets",
+      "local": "Shinobi-Rx/assets-library",
+      "role": "assets",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Hash-locked shared asset library (characters, looks) in the game-factory library format.",
+      "docs": [
+        "README.md",
+        "INDEX.md"
+      ],
+      "handbook_page": "handbook/02-repos/shinobi-rx-assets.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "pixel-shinobi-rx",
+      "github": "https://github.com/bsommers/pixel-shinobi-rx",
+      "local": "Shinobi-Rx/pixel-shinobi-rx",
+      "role": "game",
+      "status": "active",
+      "visibility": "public",
+      "summary": "2D pixel-art stealth/action platformer starring Neo; web Canvas2D, slice 1 (Stone Ruins) playable.",
+      "docs": [
+        "README.md",
+        "ARCHITECTURE.md",
+        "AGENTS.md"
+      ],
+      "handbook_page": "handbook/02-repos/pixel-shinobi-rx.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "game-factory-lines",
+      "github": "https://github.com/bsommers/game-factory-lines",
+      "local": "game-factory-lines",
+      "role": "format",
+      "status": "building",
+      "visibility": "unpublished",
+      "summary": "Owns FLX (Factory Line eXchange): vocab packs, factory graph, events, records, game model, validator and the factory-line visualizer.",
+      "docs": [
+        "README.md",
+        "SPEC/README.md",
+        "AGENTS.md"
+      ],
+      "handbook_page": "handbook/02-repos/game-factory-lines.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "game-factory-gateway",
+      "github": "https://github.com/bsommers/game-factory-gateway",
+      "local": "game-factory-gateway",
+      "role": "gateway",
+      "status": "building",
+      "visibility": "unpublished",
+      "summary": "Pipeline manager: an API gateway / service mesh for factory subsystems with policy, normalised envelopes and FLX events.",
+      "docs": [
+        "README.md",
+        "SPEC/README.md",
+        "AGENTS.md"
+      ],
+      "handbook_page": "handbook/02-repos/game-factory-gateway.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "game-factory-foreman",
+      "github": "https://github.com/bsommers/game-factory-foreman",
+      "local": "game-factory-foreman",
+      "role": "foreman",
+      "status": "building",
+      "visibility": "unpublished",
+      "summary": "Personas, machinery catalog and the central register of operations, pitfalls, learnings and decisions as FLX records.",
+      "docs": [
+        "README.md",
+        "SPEC/README.md",
+        "AGENTS.md"
+      ],
+      "handbook_page": "handbook/02-repos/game-factory-foreman.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "secret-keeper",
+      "github": "https://github.com/bsommers/secret-keeper",
+      "local": "../security/secret-keeper",
+      "role": "security",
+      "status": "planned",
+      "visibility": "unpublished",
+      "summary": "Local-first secrets manager (skeeper) with exec injection so agents never see values; cloud backends later. Private repo.",
+      "docs": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "handbook_page": "handbook/02-repos/secret-keeper.md",
+      "expects_backlink": true
+    }
+  ]
+}

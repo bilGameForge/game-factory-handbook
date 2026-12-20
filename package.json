@@ -1,0 +1,15 @@
+{
+  "name": "game-factory-handbook",
+  "version": "0.1.0",
+  "description": "The Game Factory Handbook: central documentation for the game-factory ecosystem, with a zero-dependency sync checker that keeps it aware of every repo.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Bill Sommers",
+  "repository": { "type": "git", "url": "git+https://github.com/bsommers/game-factory-handbook.git" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/",
+    "sync-check": "node scripts/sync-check.mjs",
+    "verify": "node --test test/ && node scripts/sync-check.mjs --report-only"
+  }
+}

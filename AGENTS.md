@@ -1,0 +1,23 @@
+# AGENTS.md: Game Factory Handbook
+
+This repo is the central documentation for the game-factory ecosystem. Plain Markdown, Mermaid diagrams, no build step. Start at [README.md](README.md).
+
+## Working in this repo
+
+- `npm test` runs the checker's unit tests; `npm run verify` = tests + `node scripts/sync-check.mjs --report-only`. Run it before finishing; it must be green.
+- Set `TMPDIR` to a directory on a data disk before running tests (never `/tmp`).
+- `catalog/repos.json` is the source of truth for the list of repos. Every catalog entry needs a page `handbook/02-repos/<id>.md`, and every page needs a catalog entry.
+- Relative links must resolve (`sync-check` checks files and `#anchors`). Link to other repos with `https://github.com/bsommers/<repo>/...` URLs, never local paths.
+- Never write build-host names, addresses or home-directory paths into any file here. Use repo-relative paths or GitHub URLs.
+- Never edit another repo from here. Read them; write handbook pages.
+- Zero dependencies, Node 20 or newer, ESM. Output follows the factory envelope `{ok,data,error,next}` and exit codes 0/1/2.
+- Commit locally when work is green; push only when the owner asks.
+- Mark sections that depend on unfinished repos with `<!-- refresh-after: <repo-id> -->`; list open markers with `node scripts/sync-check.mjs --json`.
+
+---
+
+<!-- Paste everything below this line into the AGENTS.md of every ecosystem repo. -->
+
+## Keep the Game Factory Handbook current
+
+This repo is part of the Game Factory ecosystem, documented in the [Game Factory Handbook](https://github.com/bsommers/game-factory-handbook). When you change this repo's **purpose, CLI or entry points, status (for example released, published, renamed, made private), or its integration with other ecosystem repos**, update this repo's page in the handbook (`handbook/02-repos/<repo-id>.md`) and its entry in `catalog/repos.json`, in the same working session, and note it in your checkpoint. If you cannot edit the handbook from here, write the needed change in your checkpoint or hand-off under "Handbook update needed" so the orchestrator applies it. New repos: add a catalog entry, a page, and the README backlink (see the handbook's `docs/BACKLINK.md`). Never put secrets, build-host names or home-directory paths in handbook pages.

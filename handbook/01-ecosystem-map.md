@@ -95,7 +95,7 @@ flowchart LR
 | foreman | game-factory | ingest of `docs/LEARNINGS*.md` | built (dry-run seed example) |
 | tracker, game-factory skills | lines | dual-write, `flx.validate` capabilities | proposed in lines `SPEC/09` |
 
-Status checked against each repo's README, `SPEC/` and CLI on 2026-12-20; lines, gateway and foreman are pushed (public); secret-keeper is pending (private).
+Status checked against each repo's README, `SPEC/` and CLI on 2026-12-20; lines, gateway and foreman are pushed (public); secret-keeper is pushed (private).
 
 ## Related
 

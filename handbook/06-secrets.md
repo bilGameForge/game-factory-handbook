@@ -2,7 +2,7 @@
 
 How credentials are handled across the ecosystem. Short version: **no secret ever lives in a repo, a prompt, a log or an agent's context.** Tools that need one get it from the environment of their own process, placed there by `skeeper`.
 
-> Checked on 2026-12-20 against [secret-keeper](02-repos/secret-keeper.md) `16771f8` (131 tests passed, 1 skipped; `skeeper --help` and `skeeper backends` were run). The repo is committed locally and will be pushed as a **private** GitHub repo.
+> Checked on 2026-12-20 against [secret-keeper](02-repos/secret-keeper.md) `4a15e6f` (131 tests passed, 1 skipped; `skeeper --help` and `skeeper backends` were run). It is pushed as a **private** GitHub repo.
 
 ## The problem
 

@@ -1,6 +1,6 @@
 # Build report, 2026-12-20: what we built and how it fits together
 
-*Snapshot of 2026-12-20. First written in the early afternoon while four repos were still being built, then **refreshed the same afternoon** against their committed state (lines `b35cac3`, gateway `e6549f4`, foreman `c6bf4ec`, secret-keeper `16771f8`); the CLIs and test suites were run for the refresh. It cites repos, commits and test counts so every claim can be checked; see [what was re-run](#7-evidence-index).*
+*Snapshot of 2026-12-20. First written in the early afternoon while four repos were still being built, then **refreshed the same afternoon** against their committed state (lines `b35cac3`, gateway `e6549f4`, foreman `c6bf4ec`, secret-keeper `4a15e6f`); the CLIs and test suites were run for the refresh. It cites repos, commits and test counts so every claim can be checked; see [what was re-run](#7-evidence-index).*
 
 ## 1. Executive summary
 
@@ -45,7 +45,7 @@ State read from git and the per-repo checkpoints at the time of writing.
 | game-factory-lines | `main` @ `b35cac3` | pushed, public | untracked `docs/diagrams/` | **61 tests pass**; `flx validate` clean on the Pallet Runner example |
 | game-factory-gateway | `main` @ `e6549f4` | pushed, public | untracked `assets/`, `docs/assets/`, `tools/` | **143 tests pass**; `gw mechanics parry` and `gw plan` run |
 | game-factory-foreman | `main` @ `c6bf4ec` | pushed, public | clean | **99 tests pass**; 6 personas, 21 machinery descriptors |
-| secret-keeper | `main` @ `16771f8` | local only (planned **private**) | clean | **131 passed, 1 skipped**; `skeeper` runs, `skeeper backends` lists 6 local and 6 cloud stub backends |
+| secret-keeper | `main` @ `4a15e6f` | pushed, **private** | clean | **131 passed, 1 skipped**; `skeeper` runs, `skeeper backends` lists 6 local and 6 cloud stub backends |
 
 > **A correction worth knowing about.** The orchestrator's brief for this report listed the Pallet Runner sprites and the game-factory sprite creator as *uncommitted, pending review*. By the time the per-repo sessions wrote their checkpoints they had been committed: Pallet Runner sprites as `0f85cb1` (on `main`, pushed), the game-factory sprite creator as `7ac38bf` (pushed on the feature branch; PR #36 open, not merged). This report follows git.
 
@@ -127,7 +127,7 @@ Gameplay telemetry from botplay or playtests is ordinary `flx.event` lines with 
 
 ### 3.6 secret-keeper
 
-After the owner asked for a local secrets manager with later cloud support and "common awareness", a search of the registry and source tree found none, only ad-hoc patterns. The new repo ([secret-keeper](../handbook/02-repos/secret-keeper.md): `skeeper`, `skeeper-mcp`) is Python standard library only, with six local backends (`systemd-creds` default, `gpg`, `file`, `env`, `command`, `keyring`) and six cloud stubs (GCP, AWS, Azure, Vault, 1Password, Bitwarden), a project manifest, scan, catalog, doctor, audit and **exec injection**. Committed as `16771f8` with 131 tests passed and 1 skipped; the GitHub repo will be **private**; importing real keys is left to the owner.
+After the owner asked for a local secrets manager with later cloud support and "common awareness", a search of the registry and source tree found none, only ad-hoc patterns. The new repo ([secret-keeper](../handbook/02-repos/secret-keeper.md): `skeeper`, `skeeper-mcp`) is Python standard library only, with six local backends (`systemd-creds` default, `gpg`, `file`, `env`, `command`, `keyring`) and six cloud stubs (GCP, AWS, Azure, Vault, 1Password, Bitwarden), a project manifest, scan, catalog, doctor, audit and **exec injection**. Built with 131 tests passed and 1 skipped and pushed as a **private** GitHub repo (`4a15e6f`); importing real keys is left to the owner.
 
 ```mermaid
 sequenceDiagram
@@ -245,7 +245,7 @@ sequenceDiagram
 | game-factory-lines | `npm test`: 62 pass, 0 fail (re-run 2026-12-20, `b35cac3`); `flx game coverage` run on both examples |
 | game-factory-gateway | `npm test`: 143 pass, 0 fail (re-run, `e6549f4`); `gw mechanics parry`, `gw plan`, `gw run` and `gw serve` exercised |
 | game-factory-foreman | `npm test`: 99 pass, 0 fail (re-run, `c6bf4ec`); `foreman personas` and `foreman machinery` exercised |
-| secret-keeper | `uv run pytest`: 131 passed, 1 skipped (re-run, `16771f8`); `skeeper --help` and `skeeper backends` exercised |
+| secret-keeper | `uv run pytest`: 131 passed, 1 skipped (re-run, `4a15e6f`); `skeeper --help` and `skeeper backends` exercised |
 
 Test counts for the older repos come from their own checkpoints and were not re-run for this report. The four new repos were re-run for the refresh.
 

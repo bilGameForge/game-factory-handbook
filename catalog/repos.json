@@ -277,9 +277,9 @@
       "role": "security",
       "status": "active",
       "visibility": "private",
-      "published": false,
+      "published": true,
       "verified": {
-        "head": "16771f8",
+        "head": "4a15e6f",
         "tests": "131 passed, 1 skipped (pytest)",
         "date": "2026-12-20"
       },

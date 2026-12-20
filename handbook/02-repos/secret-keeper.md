@@ -11,7 +11,7 @@
 | Status | active (as of 2026-12-20) |
 | Visibility | private |
 | Owner persona | machinist (see [05](../05-agents-and-sessions.md#personas)) |
-| Last verified | `16771f8`, 131 passed, 1 skipped (pytest) (2026-12-20) |
+| Last verified | `4a15e6f`, 131 passed, 1 skipped (pytest) (2026-12-20) |
 | Checkpoint | None; see `AGENTS.md`. |
 
 ## Purpose
@@ -22,7 +22,7 @@ The central idea is **exec injection**: `skeeper exec --only <name> -- <command>
 
 ## Status
 
-- Active. One commit; HEAD `16771f8` ("local secrets manager (skeeper CLI + skeeper-mcp) with SPEC and tests"). **131 passed, 1 skipped** (`uv run pytest`). The GitHub repo will be **private** (a security tool); the owner can change that. Not pushed yet.
+- Active. HEAD `4a15e6f` (build, full docs suite, diagrams and brand kit). **131 passed, 1 skipped** (`scripts/verify.sh`, also green on a second Linux host). Pushed as a **private** GitHub repo (a security tool); the owner can change that.
 - Backends, from `skeeper backends`: six local (`systemd-creds` default, `gpg`, `file` flagged as plaintext at rest, `env` and `command` read-only references, `keyring` which needs `secret-tool`) and six cloud stubs (GCP Secret Manager, AWS Secrets Manager, Azure Key Vault, HashiCorp Vault, 1Password, Bitwarden) that report `unavailable` until implemented.
 - Importing real keys is left to the owner: `skeeper import file|env ...` migrates existing key files or variables.
 

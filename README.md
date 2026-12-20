@@ -92,7 +92,7 @@ Requires Node 20 or newer. No dependencies. The checker never edits any repo; it
 
 ## Status
 
-Written and refreshed 2026-12-20. The four newest repos (lines, gateway, foreman, secret-keeper) were checked against their committed state and test suites that day; lines, gateway and foreman have since been pushed (public); secret-keeper is still pending (private). Where a page depends on a repo that is still unfinished, mark it with a `<!-- refresh-after: <repo-id> -->` comment; `sync-check` lists open markers (currently none).
+Written and refreshed 2026-12-20. The four newest repos (lines, gateway, foreman, secret-keeper) were checked against their committed state and test suites that day; lines, gateway and foreman have since been pushed (public) and secret-keeper (private). Where a page depends on a repo that is still unfinished, mark it with a `<!-- refresh-after: <repo-id> -->` comment; `sync-check` lists open markers (currently none).
 
 ## License
 

@@ -1,6 +1,6 @@
 # 01 Ecosystem map
 
-One picture of every repo and the ways they talk to each other. Solid arrows are in place today; dashed arrows are designed in a `SPEC/` and being built.
+One picture of every repo and the ways they talk to each other. Solid arrows are in use today. Dashed arrows are the FLX layer and secrets: built (P0) and committed locally in the new repos, specified in their `SPEC/` folders, but not yet adopted by the older repos.
 
 ## The big diagram
 
@@ -142,15 +142,16 @@ flowchart LR
 | game-pipeline | audio-build-subsys | `audio_bank` and `tts_speech` node types | in use |
 | shinobi-rx-assets | shinobi-rx, pallet-runner | hash-locked asset library | in use |
 | pallet-runner | shinobi-rx | unlock drop files in `out/unlocks` or `SHINOBI_UNLOCKS_DIR` | in use |
-| gateway | subsystems | service descriptors, dialect normalisation, policy | in build |
-| gateway, adapters | lines | `.flx/events/*.jsonl` | in build |
-| foreman | lines | `.flx/records/*.jsonl`, vendored FLX validator | in build |
-| lines | ontology-graph-visualizer | Scene IR export | in build |
+| gateway | subsystems | service descriptors, dialect normalisation, policy (`gw call`, `gw plan`) | built (P0); `gw run`, `serve`, `mcp` are stubs |
+| gateway, adapters | lines | `.flx/events/*.jsonl` (`gw:job.*`, `gw:approval.*`, ...) and `flx adapt` | built (P0) |
+| foreman | lines | `flx.record` with an `x_fm` payload, vendored FLX pinned to lines `f40eb36` | built (P0) |
+| lines | ontology-graph-visualizer | `flx export scene-ir` | built (P0) |
 | lines | OntoLogic | optional `.logic` export | later phase |
-| secret-keeper | any CLI | exec injection | in build |
+| secret-keeper | any CLI | `skeeper exec` injection; optional foreman-style records | built, local |
+| foreman | game-factory | ingest of `docs/LEARNINGS*.md` | built (dry-run seed example) |
+| tracker, game-factory skills | lines | dual-write, `flx.validate` capabilities | proposed in lines `SPEC/09` |
 
-<!-- refresh-after: game-factory-gateway -->
-The *in build* rows reflect the shared design brief and whatever the new repos contained on 2026-12-20. Re-check them against each repo's `SPEC/` once it is published.
+Status checked against each repo's README, `SPEC/` and CLI on 2026-12-20; the new repos are not yet pushed to GitHub.
 
 ## Related
 

@@ -54,6 +54,15 @@ test('CAT-02 validateCatalog reports shape problems', () => {
   assert.match(validateCatalog({ schema: 1, handbook: URL_, repos: [] })[0], /non-empty/);
 });
 
+test('CAT-03 optional published and verified fields are validated', () => {
+  const ok = repoEntry('alpha', 'alpha', { published: false, verified: { head: 'f40eb36', tests: '61 node tests', date: '2026-12-20' } });
+  assert.deepEqual(validateCatalog({ schema: 1, handbook: URL_, repos: [ok] }), []);
+  const bad = repoEntry('alpha', 'alpha', { published: 'no', verified: { head: 'zz', tests: 5, date: 'today' } });
+  const p = validateCatalog({ schema: 1, handbook: URL_, repos: [bad] }).join('\n');
+  assert.match(p, /"published" must be boolean/);
+  assert.match(p, /"verified" must be/);
+});
+
 test('LNK-01 extractLinks ignores code fences and inline code', () => {
   const md = 'a [x](one.md) `[y](two.md)`\n```\n[z](three.md)\n```\n[ref]: four.md\n![i](img.png "t")\n';
   assert.deepEqual(extractLinks(md).sort(), ['four.md', 'img.png', 'one.md']);

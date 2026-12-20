@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "handbook": "https://github.com/bsommers/game-factory-handbook",
-  "note": "local paths are relative to HANDBOOK_SRC_ROOT (default: the parent directory of the handbook checkout). github is null when the repo is not on GitHub.",
+  "note": "local paths are relative to HANDBOOK_SRC_ROOT (default: the parent directory of the handbook checkout). github is null when the repo is not on GitHub. published:false means the repo exists locally with commits but has not been pushed yet; the github URL is then the planned name. verified records the HEAD and test result last checked by the handbook.",
   "repos": [
     {
       "id": "game-factory",
@@ -209,8 +209,14 @@
       "github": "https://github.com/bsommers/game-factory-lines",
       "local": "game-factory-lines",
       "role": "format",
-      "status": "building",
-      "visibility": "unpublished",
+      "status": "active",
+      "visibility": "public",
+      "published": false,
+      "verified": {
+        "head": "f40eb36",
+        "tests": "61 node tests, 0 fail",
+        "date": "2026-12-20"
+      },
       "summary": "Owns FLX (Factory Line eXchange): vocab packs, factory graph, events, records, game model, validator and the factory-line visualizer.",
       "docs": [
         "README.md",
@@ -225,8 +231,14 @@
       "github": "https://github.com/bsommers/game-factory-gateway",
       "local": "game-factory-gateway",
       "role": "gateway",
-      "status": "building",
-      "visibility": "unpublished",
+      "status": "active",
+      "visibility": "public",
+      "published": false,
+      "verified": {
+        "head": "9190f28",
+        "tests": "143 node tests, 0 fail",
+        "date": "2026-12-20"
+      },
       "summary": "Pipeline manager: an API gateway / service mesh for factory subsystems with policy, normalised envelopes and FLX events.",
       "docs": [
         "README.md",
@@ -241,8 +253,14 @@
       "github": "https://github.com/bsommers/game-factory-foreman",
       "local": "game-factory-foreman",
       "role": "foreman",
-      "status": "building",
-      "visibility": "unpublished",
+      "status": "active",
+      "visibility": "public",
+      "published": false,
+      "verified": {
+        "head": "349aaac",
+        "tests": "99 node tests, 0 fail",
+        "date": "2026-12-20"
+      },
       "summary": "Personas, machinery catalog and the central register of operations, pitfalls, learnings and decisions as FLX records.",
       "docs": [
         "README.md",
@@ -257,8 +275,14 @@
       "github": "https://github.com/bsommers/secret-keeper",
       "local": "../security/secret-keeper",
       "role": "security",
-      "status": "planned",
-      "visibility": "unpublished",
+      "status": "active",
+      "visibility": "private",
+      "published": false,
+      "verified": {
+        "head": "16771f8",
+        "tests": "131 passed, 1 skipped (pytest)",
+        "date": "2026-12-20"
+      },
       "summary": "Local-first secrets manager (skeeper) with exec injection so agents never see values; cloud backends later. Private repo.",
       "docs": [
         "README.md",

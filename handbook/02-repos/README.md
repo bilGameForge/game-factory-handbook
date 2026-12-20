@@ -16,9 +16,9 @@ One page per repo. Each lists purpose, status, entry points, key docs, integrati
 | [pallet-runner](pallet-runner.md) | game | released | public | High-Rack Havoc - zero-dependency web Canvas2D warehouse arcade companion, playable on GitHub Pages. |
 | [shinobi-rx-assets](shinobi-rx-assets.md) | assets | active | public | Hash-locked shared asset library (characters, looks) in the game-factory library format. |
 | [pixel-shinobi-rx](pixel-shinobi-rx.md) | game | active | public | 2D pixel-art stealth/action platformer starring Neo; web Canvas2D, slice 1 (Stone Ruins) playable. |
-| [game-factory-lines](game-factory-lines.md) | format | building | unpublished | Owns FLX (Factory Line eXchange): vocab packs, factory graph, events, records, game model, validator and the factory-line visualizer. |
-| [game-factory-gateway](game-factory-gateway.md) | gateway | building | unpublished | Pipeline manager: an API gateway / service mesh for factory subsystems with policy, normalised envelopes and FLX events. |
-| [game-factory-foreman](game-factory-foreman.md) | foreman | building | unpublished | Personas, machinery catalog and the central register of operations, pitfalls, learnings and decisions as FLX records. |
-| [secret-keeper](secret-keeper.md) | security | planned | unpublished | Local-first secrets manager (skeeper) with exec injection so agents never see values; cloud backends later. Private repo. |
+| [game-factory-lines](game-factory-lines.md) | format | active | public | Owns FLX (Factory Line eXchange): vocab packs, factory graph, events, records, game model, validator and the factory-line visualizer. |
+| [game-factory-gateway](game-factory-gateway.md) | gateway | active | public | Pipeline manager: an API gateway / service mesh for factory subsystems with policy, normalised envelopes and FLX events. |
+| [game-factory-foreman](game-factory-foreman.md) | foreman | active | public | Personas, machinery catalog and the central register of operations, pitfalls, learnings and decisions as FLX records. |
+| [secret-keeper](secret-keeper.md) | security | active | private | Local-first secrets manager (skeeper) with exec injection so agents never see values; cloud backends later. Private repo. |
 
 Local sibling repos not in the catalog: older games (arthurian, catxzzon, cheesemageddon, clubpharmacy, pawfall, rat-ops, dumb-bunny, super-mamsclub-fighter) appear in the foreman's machinery catalog as historical projects, and `game-factory-action-catalog` and `game-factory-pipeline-wt` are git worktrees of game-factory.

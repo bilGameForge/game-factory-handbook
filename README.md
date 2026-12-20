@@ -63,7 +63,7 @@ Requires Node 20 or newer. No dependencies. The checker never edits any repo; it
 
 ## Status
 
-Written 2026-12-20. Several repos described here are still being built; sections that need a final pass once they land are marked with `refresh-after` comments, which `sync-check` lists.
+Written and refreshed 2026-12-20. The four newest repos (lines, gateway, foreman, secret-keeper) were checked against their committed state and test suites that day; none is pushed to GitHub yet. Where a page depends on a repo that is still unfinished, mark it with a `<!-- refresh-after: <repo-id> -->` comment; `sync-check` lists open markers (currently none).
 
 ## License
 

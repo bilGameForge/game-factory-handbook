@@ -38,7 +38,7 @@ The README is the manual; `docs/LEARNINGS.md` records what went wrong.
 - `docs/LEARNINGS.md`
 - `docs/CHECKPOINT.md`
 
-_These links start working once the repo is published._
+_These links start working once the repo is pushed._
 
 ## Integration points
 

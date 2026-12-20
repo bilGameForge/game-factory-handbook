@@ -2,7 +2,7 @@
 
 **FLX** (Factory Line eXchange, `flx/1`) is the shared, extensible format in which every user of the factory (AI agents, humans, IDEs, CI) tracks pipeline progress, describes a factory graph, records operational learnings and models the game being built. It gives persistence and one common view across tools that previously each had their own state format.
 
-> **Canonical definition:** the `SPEC/` folder of [game-factory-lines](02-repos/game-factory-lines.md) (normative: `SPEC/02-flx-format.md`; vocab and the four tiers: `SPEC/03`; game mechanics: `SPEC/07`). This page is a summary for orientation, checked against lines `f40eb36` on 2026-12-20. If it disagrees with the SPEC, the SPEC wins (and the SPEC itself says the schemas and tests win over its prose).
+> **Canonical definition:** the `SPEC/` folder of [game-factory-lines](02-repos/game-factory-lines.md) (normative: `SPEC/02-flx-format.md`; vocab and the four tiers: `SPEC/03`; game mechanics: `SPEC/07`). This page is a summary for orientation, checked against lines `b35cac3` on 2026-12-20. If it disagrees with the SPEC, the SPEC wins (and the SPEC itself says the schemas and tests win over its prose).
 
 ## Why a common format
 
@@ -107,6 +107,10 @@ flowchart TB
   TRV --> t1["push_pull, hazard_avoid, platform_ride"]
   NAR --> n1["dialog_choice, reveal_clue, accuse"]
 ```
+
+![Game mechanics ontology tracking](../docs/diagrams/flx/05_game_mechanics_tracking.svg)
+
+*Figure 5: game mechanics tracking.* ([PNG](../docs/diagrams/flx/05_game_mechanics_tracking.png), source: `docs/diagrams/flx/05_game_mechanics_tracking.py`)
 
 Each concept may carry `implementedBy[]` references to factory primitives, for example `gf:combat3d#block`, `gf:combat3d#parryWindow`, `gf:locomotion3d#dodge`, `gf:fighter2d#blockstun`. That is how a designer sees, for a given game, which mechanics exist and which factory module implements them.
 

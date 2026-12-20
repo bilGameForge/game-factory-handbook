@@ -4,14 +4,14 @@
 
 | | |
 |---|---|
-| GitHub | [bsommers/game-factory-foreman](https://github.com/bsommers/game-factory-foreman) (planned; not pushed yet) |
+| GitHub | [bsommers/game-factory-foreman](https://github.com/bsommers/game-factory-foreman) (public, pushed 2026-12-20) |
 | Local sibling | `game-factory-foreman` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `game-factory-foreman` |
 | Role | foreman |
 | Status | active (as of 2026-12-20) |
 | Visibility | public |
 | Owner persona | foreman (see [05](../05-agents-and-sessions.md#personas)) |
-| Last verified | `349aaac`, 99 node tests, 0 fail (2026-12-20) |
+| Last verified | `c6bf4ec`, 99 node tests, 0 fail (2026-12-20) |
 | Checkpoint | None; see `docs/` for notes. |
 
 ## Purpose
@@ -22,9 +22,9 @@ Six personas: **foreman** (runs the floor, dispatches work, enforces gates, logs
 
 ## Status
 
-- Version 0.1.0, a working skeleton. Two commits; HEAD `349aaac` ("vendor FLX schemas, core + gm vocab from game-factory-lines f40eb36"). **99 tests pass** (`npm test`). Local only; planned as public. Clean tree when checked.
+- Version 0.1.0, a working skeleton. Two commits; HEAD `c6bf4ec` ("vendor FLX schemas, core + gm vocab from game-factory-lines b35cac3"). **99 tests pass** (`npm test`). Local only; planned as public. Clean tree when checked.
 - Built and tested: the register (append-only records, one file per writer, order-independent index), the LEARNINGS ingester, reports (KPIs K1 to K8 and M9 to M16), the CLI, 21 machinery descriptors and the six personas. A seed example (`examples/seed-register/`) is the dry-run output of ingesting the existing LEARNINGS files.
-- Not built: HTTP and MCP surfaces, Plane projection and the visualizer overlay (roadmap P4). The vendored FLX copy is pinned to lines `f40eb36` (see `vendor/flx/MANIFEST.json`); the README inside `vendor/flx/` still says "not synced yet", which is out of date.
+- Not built: HTTP and MCP surfaces, Plane projection and the visualizer overlay (roadmap P4). The vendored FLX copy is pinned to lines `b35cac3` (see `vendor/flx/MANIFEST.json`); the README inside `vendor/flx/` still says "not synced yet", which is out of date.
 
 ## CLI and entry points
 

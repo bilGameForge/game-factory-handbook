@@ -4,14 +4,14 @@
 
 | | |
 |---|---|
-| GitHub | [bsommers/game-factory-lines](https://github.com/bsommers/game-factory-lines) (planned; not pushed yet) |
+| GitHub | [bsommers/game-factory-lines](https://github.com/bsommers/game-factory-lines) (public, pushed 2026-12-20) |
 | Local sibling | `game-factory-lines` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `game-factory-lines` |
 | Role | format |
 | Status | active (as of 2026-12-20) |
 | Visibility | public |
 | Owner persona | machinist (see [05](../05-agents-and-sessions.md#personas)) |
-| Last verified | `f40eb36`, 61 node tests, 0 fail (2026-12-20) |
+| Last verified | `b35cac3`, 62 node tests, 0 fail (2026-12-20) |
 | Checkpoint | `docs/` holds contributor checkpoint notes; no `CHECKPOINT.md` yet. |
 
 ## Purpose
@@ -22,7 +22,7 @@ Seven document kinds: `flx.vocab`, `flx.factory`, `flx.event`, `flx.record`, `fl
 
 ## Status
 
-- P0 is complete (SPEC roadmap). Two commits; HEAD `f40eb36` ("adopt fm pack v1.2.0 from game-factory-foreman"). **61 tests pass** (`npm test`). Untracked `docs/diagrams/` was present when checked. Local only; the GitHub repo is planned as public.
+- P0 is complete (SPEC roadmap). Two commits; HEAD `b35cac3` ("adopt fm pack v1.2.0 from game-factory-foreman"). **62 tests pass** (`npm test`). Untracked `docs/diagrams/` was present when checked. Local only; the GitHub repo is planned as public.
 - Not built yet: `flx serve` (a stub; the planned address is 127.0.0.1:4790), the richer visualizer views, `flx lock` and tracker dual-write (roadmap P1 and later). The visualizer today is `web/index.html`, which loads a `state.json` produced by `flx project` and draws line swimlanes.
 - Examples: `examples/pallet-runner` (factory, events, records, game) validates with 0 issues; `examples/shinobi-rx/game.json`. Coverage, run here: Shinobi Rx 13 abilities (10 tested, 3 implemented; gap `OFFENSE_NO_COUNTER` for `boss-zone-attack`); Pallet Runner 10 abilities (6 tested, 4 designed; four `OFFENSE_NO_COUNTER` gaps).
 

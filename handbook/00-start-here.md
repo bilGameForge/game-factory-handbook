@@ -36,7 +36,7 @@ This handbook is the one place that describes all of it and how the pieces fit.
 |---|---|
 | game-factory, game-pipeline, audio subsystems, tracker | In use daily. Documented in their own repos. |
 | Games | Shinobi Rx released (v0.3.0), Pallet Runner live on Pages, Pixel Shinobi Rx slice 1 playable |
-| FLX, lines, gateway, foreman | P0 built and committed locally, each with a full `SPEC/`: lines 61 tests, gateway 143, foreman 99. Not yet pushed to GitHub. Gateway `run`, `serve` and `mcp`, `flx serve` and the foreman HTTP/MCP surfaces are still stubs or specified only. |
+| FLX, lines, gateway, foreman | P0 built and committed, each with a full `SPEC/`: lines 62 tests, gateway 143, foreman 99. Pushed to GitHub (public). Gateway `run`, `serve` and `mcp`, `flx serve` and the foreman HTTP/MCP surfaces are still stubs or specified only. |
 | secret-keeper | Built and committed locally (131 tests passed, 1 skipped); the GitHub repo will be private. Not yet pushed. |
 
 The [build report](../reports/2026-12-20-build-report.md) has the full account with evidence.

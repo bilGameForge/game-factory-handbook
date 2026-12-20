@@ -211,10 +211,10 @@
       "role": "format",
       "status": "active",
       "visibility": "public",
-      "published": false,
+      "published": true,
       "verified": {
-        "head": "f40eb36",
-        "tests": "61 node tests, 0 fail",
+        "head": "b35cac3",
+        "tests": "62 node tests, 0 fail",
         "date": "2026-12-20"
       },
       "summary": "Owns FLX (Factory Line eXchange): vocab packs, factory graph, events, records, game model, validator and the factory-line visualizer.",
@@ -233,9 +233,9 @@
       "role": "gateway",
       "status": "active",
       "visibility": "public",
-      "published": false,
+      "published": true,
       "verified": {
-        "head": "9190f28",
+        "head": "e6549f4",
         "tests": "143 node tests, 0 fail",
         "date": "2026-12-20"
       },
@@ -255,9 +255,9 @@
       "role": "foreman",
       "status": "active",
       "visibility": "public",
-      "published": false,
+      "published": true,
       "verified": {
-        "head": "349aaac",
+        "head": "c6bf4ec",
         "tests": "99 node tests, 0 fail",
         "date": "2026-12-20"
       },

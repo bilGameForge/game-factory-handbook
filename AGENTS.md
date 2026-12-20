@@ -1,6 +1,6 @@
 # AGENTS.md: Game Factory Handbook
 
-This repo is the central documentation for the game-factory ecosystem. Plain Markdown, Mermaid diagrams, no build step. Start at [README.md](README.md).
+This repo is the central documentation for the game-factory ecosystem. Plain Markdown, generated diagrams-as-code figures (Mermaid only for small flows), no build step. Start at [README.md](README.md).
 
 ## Working in this repo
 
@@ -9,6 +9,8 @@ This repo is the central documentation for the game-factory ecosystem. Plain Mar
 - `catalog/repos.json` is the source of truth for the list of repos. Every catalog entry needs a page `handbook/02-repos/<id>.md`, and every page needs a catalog entry.
 - Relative links must resolve (`sync-check` checks files and `#anchors`). Link to other repos with `https://github.com/bsommers/<repo>/...` URLs, never local paths.
 - Never write build-host names, addresses or home-directory paths into any file here. Use repo-relative paths or GitHub URLs.
+- Diagrams live in `docs/diagrams/<area>/NN_name.py` (SVG + PNG beside them). Regenerate with `DIAGRAMS_AS_CODE=<checkout> docs/diagrams/render.sh`, check with `--lint` (0 findings). The ecosystem map is built from `catalog/repos.json`: re-render after any catalog change (a test enforces it). Delete `__pycache__` before committing.
+- Brand kit: `node tools/brand/gen.mjs` writes `docs/assets/` and `assets/`. User docs are in `docs/` (start at `docs/README.md`).
 - Never edit another repo from here. Read them; write handbook pages.
 - Zero dependencies, Node 20 or newer, ESM. Output follows the factory envelope `{ok,data,error,next}` and exit codes 0/1/2.
 - Commit locally when work is green; push only when the owner asks.

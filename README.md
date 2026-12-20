@@ -1,12 +1,41 @@
+<p align="center"><img src="docs/assets/logo.svg" alt="Game Factory Handbook" width="900"></p>
+
 # Game Factory Handbook
 
-The central documentation for the whole **game-factory ecosystem**: the repos that build games with a swarm of AI agents, the format they share to track their work (FLX), the personas that run the floor, and the conventions that keep it all consistent.
+> The central documentation for the whole **game-factory ecosystem**: the 16 repos that build games with a swarm of AI agents, the format they share to track their work (FLX), the personas that run the floor, and the conventions that keep it consistent.
 
-It is plain Markdown with [Mermaid](https://mermaid.js.org/) diagrams. GitHub renders everything; there is no build step.
+Plain Markdown plus diagrams-as-code figures. GitHub renders everything; reading needs no build step. A machine-readable [catalog](catalog/repos.json) lists every repo, the zero-dependency `scripts/sync-check.mjs` verifies the links in both directions, and [AGENTS.md](AGENTS.md) tells agents in any repo to update the handbook when something that matters changes. See [Maintenance](handbook/09-maintenance.md).
 
-> The handbook is **aware of the other repos and they are aware of it**. A machine-readable [catalog](catalog/repos.json) lists every repo, `scripts/sync-check.mjs` verifies the links in both directions, and [AGENTS.md](AGENTS.md) tells agents in any repo to update the handbook when they change something that matters. See [Maintenance](handbook/09-maintenance.md).
+![Ecosystem map](docs/diagrams/ecosystem/01_ecosystem_map.svg)
 
-## Start here
+*The ecosystem map is generated from `catalog/repos.json`; see the [diagram gallery](docs/diagrams/README.md).*
+
+## Getting Started
+
+```bash
+node --version                      # v20 or newer
+npm run verify                      # unit tests + sync-check (report-only); expect "OK"
+node scripts/sync-check.mjs --help  # flags and exit codes
+```
+
+Then read [handbook/00-start-here.md](handbook/00-start-here.md). The full walk-through is [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md).
+
+## Documentation
+
+| Doc | What it covers |
+|---|---|
+| [docs/README.md](docs/README.md) | Index and reading order |
+| [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md) | How to read, run sync-check, add a repo |
+| [docs/purpose.md](docs/purpose.md) | Why the handbook exists, tenets, trust boundaries |
+| [docs/architecture.md](docs/architecture.md) | How the handbook stays in sync |
+| [docs/running.md](docs/running.md) | sync-check flags, env vars, exit codes, JSON envelope |
+| [docs/how-to.md](docs/how-to.md) | Recipes: add a repo, refresh a page, add a page, re-render diagrams |
+| [docs/usermanual/](docs/usermanual/README.md) | Seven-chapter manual |
+| [docs/diagrams/README.md](docs/diagrams/README.md) | Gallery of every figure |
+
+Sibling repos: see the catalog or the [repo index](handbook/02-repos/README.md).
+
+## Start here (the handbook itself)
 
 | If you want to... | Read |
 |---|---|
@@ -63,7 +92,7 @@ Requires Node 20 or newer. No dependencies. The checker never edits any repo; it
 
 ## Status
 
-Written and refreshed 2026-12-20. The four newest repos (lines, gateway, foreman, secret-keeper) were checked against their committed state and test suites that day; none is pushed to GitHub yet. Where a page depends on a repo that is still unfinished, mark it with a `<!-- refresh-after: <repo-id> -->` comment; `sync-check` lists open markers (currently none).
+Written and refreshed 2026-12-20. The four newest repos (lines, gateway, foreman, secret-keeper) were checked against their committed state and test suites that day; lines, gateway and foreman have since been pushed (public); secret-keeper is still pending (private). Where a page depends on a repo that is still unfinished, mark it with a `<!-- refresh-after: <repo-id> -->` comment; `sync-check` lists open markers (currently none).
 
 ## License
 

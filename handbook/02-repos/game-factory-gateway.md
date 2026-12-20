@@ -4,14 +4,14 @@
 
 | | |
 |---|---|
-| GitHub | [bsommers/game-factory-gateway](https://github.com/bsommers/game-factory-gateway) (planned; not pushed yet) |
+| GitHub | [bsommers/game-factory-gateway](https://github.com/bsommers/game-factory-gateway) (public, pushed 2026-12-20) |
 | Local sibling | `game-factory-gateway` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `game-factory-gateway` |
 | Role | gateway |
 | Status | active (as of 2026-12-20) |
 | Visibility | public |
 | Owner persona | foreman (see [05](../05-agents-and-sessions.md#personas)) |
-| Last verified | `9190f28`, 143 node tests, 0 fail (2026-12-20) |
+| Last verified | `e6549f4`, 143 node tests, 0 fail (2026-12-20) |
 | Checkpoint | None; see `docs/` for operator notes. |
 
 ## Purpose
@@ -20,7 +20,7 @@ The **pipeline manager**: an API gateway and a very small local service mesh in 
 
 ## Status
 
-- P0 is built. Two commits; HEAD `9190f28` ("`flx:dependsOn` runs source before target", resolving SPEC risk R-12). **143 tests pass** (`npm test`). Local only; planned as public. Untracked `assets/`, `docs/assets/` and `tools/` were present when checked.
+- P0 is built. Two commits; HEAD `e6549f4` ("`flx:dependsOn` runs source before target", resolving SPEC risk R-12). **143 tests pass** (`npm test`). Local only; planned as public. Untracked `assets/`, `docs/assets/` and `tools/` were present when checked.
 - Built: descriptor registry (four starter services), dialect adapters (`gf`, `gp`, `ab`, `aa`, `bare`), policy engine, single calls, health checks, `gw plan` (order, parallel waves, policy verdicts and estimated cost; executes nothing), FLX event emission and routing by gameplay concept.
 - Not built (stubs or specified only): `gw run` (orchestration; currently `UNKNOWN_COMMAND`), `gw serve` and `gw mcp` (return `NOT_IMPLEMENTED`; roadmap P3).
 - Verified by running: `gw mechanics parry` resolves `gm:action.defense.parry` to game-factory `combat3d.validate` and `combat3d.simulate`; `gw plan` over the Pallet Runner example factory returns 12 stations in 4 waves.

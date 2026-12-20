@@ -23,6 +23,10 @@ flowchart LR
   SC -- "validates" --> PG
 ```
 
+![Sync sequence](../docs/diagrams/ecosystem/07_sync_sequence.svg)
+
+*Figure 7: how a repo change reaches the handbook.* ([PNG](../docs/diagrams/ecosystem/07_sync_sequence.png), source: `docs/diagrams/ecosystem/07_sync_sequence.py`)
+
 ## The three links
 
 1. **Repo to handbook (backlink).** Every repo that `expects_backlink` has one line in its README pointing at `https://github.com/bsommers/game-factory-handbook`. Exact snippet: [docs/BACKLINK.md](../docs/BACKLINK.md).

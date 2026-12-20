@@ -45,6 +45,10 @@ Work is split into **one agent session per repo**, so each session has a small c
 
 Rules for cross-repo work: a session **reads** other repos freely but edits only its own; changes needed elsewhere are written down as a proposal (a `SPEC/` integration page or an issue) or done by that repo's session.
 
+![Session and agent topology](../docs/diagrams/sessions/06_session_topology.svg)
+
+*Figure 6: session topology.* ([PNG](../docs/diagrams/sessions/06_session_topology.png), source: `docs/diagrams/sessions/06_session_topology.py`)
+
 ### Bilterm
 
 Bilterm is the terminal multiplexer used to run these sessions side by side, each in its own pane with its own working directory. It is operational tooling, not part of the published ecosystem, so this handbook does not catalogue it.

@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Docs
+
+- Brand kit (open book with a cube, green accent): `tools/brand/gen.mjs`, `docs/assets/`, `assets/`.
+- Seven diagrams-as-code figures under `docs/diagrams/` (ecosystem map generated from `catalog/repos.json`, FLX data flow, gateway, secrets flow, mechanics tracking, session topology, sync sequence) with `render.sh`; embedded in the handbook pages and build report.
+- User docs: README hero, `docs/GETTING_STARTED.md`, `purpose.md`, `architecture.md`, `running.md`, `how-to.md`, `usermanual/`, `diagrams/README.md`.
+- `test/diagrams.test.mjs` keeps the committed map in step with the catalog.
+- Catalog and pages: lines, gateway and foreman are pushed (public); heads refreshed after their history rewrite (lines now 62 tests).
+
 ## 2026-12-20
 
 - Initial handbook: README, `handbook/00`-`09`, one page per ecosystem repo (16), `catalog/repos.json`.

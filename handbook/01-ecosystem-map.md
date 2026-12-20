@@ -4,75 +4,9 @@ One picture of every repo and the ways they talk to each other. Solid arrows are
 
 ## The big diagram
 
-```mermaid
-flowchart TB
-  subgraph GAMES["Games"]
-    SR["shinobi-rx<br/>3D, Godot 4.7"]
-    PR["pallet-runner<br/>web Canvas2D"]
-    PSR["pixel-shinobi-rx<br/>2D pixel, web"]
-    AL["shinobi-rx-assets<br/>shared library"]
-  end
+![Ecosystem map of all catalog repos grouped by role](../docs/diagrams/ecosystem/01_ecosystem_map.svg)
 
-  subgraph CORE["Factory core"]
-    GF["game-factory<br/>capability registry, kits, skills"]
-    GP["game-pipeline<br/>YAML asset pipeline"]
-    AB["audio-build-subsys<br/>music, sfx, speech"]
-    AA["ai-audio-pipeline<br/>Lyria stems, Godot wiring"]
-  end
-
-  subgraph FLXL["FLX layer (new)"]
-    FL["game-factory-lines<br/>FLX format + visualizer"]
-    GW["game-factory-gateway<br/>pipeline manager"]
-    FM["game-factory-foreman<br/>personas, machinery, register"]
-  end
-
-  subgraph TRACK["Tracking"]
-    GT["gantt-swarm-tracker<br/>.tracker/ + dashboard"]
-    PS["plane-sync<br/>Plane PM"]
-  end
-
-  subgraph ONTO["Ontology tooling"]
-    OGV["ontology-graph-visualizer<br/>4-tier Scene IR"]
-    OL["OntoLogic<br/>FOL DSL to OWL/SHACL"]
-  end
-
-  SK["secret-keeper<br/>skeeper"]
-
-  GF -- "scaffold, kits, skills, sync" --> SR
-  GF -- "scaffold --web, kits, sprites" --> PR
-  GF -- "scaffold --web, kits" --> PSR
-  AL -- "hash-locked assets" --> SR
-  AL -- "hash-locked assets" --> PR
-  PR -- "unlock drop files" --> SR
-  PR -. "Neo rig reused" .-> PSR
-
-  GF -- "pipeline.* capabilities" --> GP
-  GP -- "audio_bank, tts nodes" --> AB
-  AA -. "optional Godot audio wiring" .-> SR
-
-  GW -. "capability calls (envelope + policy)" .-> GF
-  GW -. "capability calls" .-> GP
-  GW -. "capability calls" .-> AB
-  GW -. "capability calls" .-> AA
-  GW -. "FLX events (.flx/events)" .-> FL
-  FM -. "FLX records (.flx/records)" .-> FL
-  FM -. "ingest LEARNINGS, machinery catalog" .-> GF
-  GT -. "adapter: tracker events to FLX" .-> FL
-  GP -. "adapter: events.jsonl to FLX" .-> FL
-  AB -. "adapter: build report to FLX" .-> FL
-  FL -. "Scene IR export" .-> OGV
-  FL -. "optional .logic export" .-> OL
-  FL -. "examples: flx.game mechanics model" .-> SR
-  FL -. "examples: flx.game mechanics model" .-> PR
-
-  GT -- ".tracker/ protocol, reused by swarm/" --> GF
-  GT -- "external_id tasks" --> PS
-  SK -. "exec injection, no values shown" .-> GW
-  SK -. "keys for Meshy, Gemini, Plane" .-> GF
-  SK -. "GEMINI_API_KEY" .-> AB
-  SK -. "GEMINI_API_KEY" .-> AA
-  SK -. "PLANE_API_KEY" .-> PS
-```
+*Figure 1: the ecosystem map, generated from `catalog/repos.json`.* ([PNG](../docs/diagrams/ecosystem/01_ecosystem_map.png), source: `docs/diagrams/ecosystem/01_ecosystem_map.py`)
 
 ## Reading the diagram
 
@@ -86,9 +20,19 @@ flowchart TB
 
 ### 3. Capability calls through the gateway
 
+![Gateway in front of the services](../docs/diagrams/ecosystem/03_gateway_in_front.svg)
+
+*Figure 3: the gateway in front of the services.* ([PNG](../docs/diagrams/ecosystem/03_gateway_in_front.png), source: `docs/diagrams/ecosystem/03_gateway_in_front.py`)
+
+
 [game-factory-gateway](02-repos/game-factory-gateway.md) (`gw`) is an API gateway for the factory. Each subsystem is a *service* with a descriptor. The four subsystems speak four different dialects (envelope or bare JSON, different exit codes, different error shapes); the gateway normalises them to the game-factory envelope `{ok,data,error,next}` and exit codes 0/1/2/3/4, applies policy (risk class, cost caps, approvals) and emits FLX events for every call.
 
 ### 4. FLX events, records and the visualizer
+
+![FLX data flow across repos](../docs/diagrams/flx/02_flx_data_flow.svg)
+
+*Figure 2: FLX data flow from writers to the projection and consumers.* ([PNG](../docs/diagrams/flx/02_flx_data_flow.png), source: `docs/diagrams/flx/02_flx_data_flow.py`)
+
 
 [game-factory-lines](02-repos/game-factory-lines.md) owns the **FLX** format. Writers append to `.flx/events/<writer>.jsonl` (what happened on the line) or `.flx/records/<writer>.jsonl` (foreman and management records). Adapters convert existing outputs (tracker events, game-pipeline `events.jsonl`, audio-build reports) into FLX. A derived *state projection* feeds the visualizer, which draws the factory lines per game, live. Vocab packs export to the [ontology-graph-visualizer](02-repos/ontology-graph-visualizer.md) Scene IR; an optional export targets [OntoLogic](02-repos/ontologic.md) `.logic` files.
 
@@ -144,14 +88,14 @@ flowchart LR
 | pallet-runner | shinobi-rx | unlock drop files in `out/unlocks` or `SHINOBI_UNLOCKS_DIR` | in use |
 | gateway | subsystems | service descriptors, dialect normalisation, policy (`gw call`, `gw plan`) | built (P0); `gw run`, `serve`, `mcp` are stubs |
 | gateway, adapters | lines | `.flx/events/*.jsonl` (`gw:job.*`, `gw:approval.*`, ...) and `flx adapt` | built (P0) |
-| foreman | lines | `flx.record` with an `x_fm` payload, vendored FLX pinned to lines `f40eb36` | built (P0) |
+| foreman | lines | `flx.record` with an `x_fm` payload, vendored FLX pinned to lines `b35cac3` | built (P0) |
 | lines | ontology-graph-visualizer | `flx export scene-ir` | built (P0) |
 | lines | OntoLogic | optional `.logic` export | later phase |
 | secret-keeper | any CLI | `skeeper exec` injection; optional foreman-style records | built, local |
 | foreman | game-factory | ingest of `docs/LEARNINGS*.md` | built (dry-run seed example) |
 | tracker, game-factory skills | lines | dual-write, `flx.validate` capabilities | proposed in lines `SPEC/09` |
 
-Status checked against each repo's README, `SPEC/` and CLI on 2026-12-20; the new repos are not yet pushed to GitHub.
+Status checked against each repo's README, `SPEC/` and CLI on 2026-12-20; lines, gateway and foreman are pushed (public); secret-keeper is pending (private).
 
 ## Related
 

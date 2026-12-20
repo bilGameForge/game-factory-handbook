@@ -1,6 +1,6 @@
 # Build report, 2026-12-20: what we built and how it fits together
 
-*Snapshot of 2026-12-20. First written in the early afternoon while four repos were still being built, then **refreshed the same afternoon** against their committed state (lines `f40eb36`, gateway `9190f28`, foreman `349aaac`, secret-keeper `16771f8`); the CLIs and test suites were run for the refresh. It cites repos, commits and test counts so every claim can be checked; see [what was re-run](#7-evidence-index).*
+*Snapshot of 2026-12-20. First written in the early afternoon while four repos were still being built, then **refreshed the same afternoon** against their committed state (lines `b35cac3`, gateway `e6549f4`, foreman `c6bf4ec`, secret-keeper `16771f8`); the CLIs and test suites were run for the refresh. It cites repos, commits and test counts so every claim can be checked; see [what was re-run](#7-evidence-index).*
 
 ## 1. Executive summary
 
@@ -8,7 +8,7 @@ The Game Factory is now a family of **sixteen repos** with one shared way to tra
 
 - **Three games exist.** [Shinobi Rx](https://github.com/bsommers/shinobi-rx), a 3D Godot 4.7 stealth game, is released as **v0.3.0** with two missions. [Pallet Runner](https://github.com/bsommers/pallet-runner), a zero-dependency web arcade game, is playable on GitHub Pages and has pixel-art runners plus a switchable detailed 16-bit art mode. [Pixel Shinobi Rx](https://github.com/bsommers/pixel-shinobi-rx), a 2D pixel-art game, went from open questions to a **playable slice with audio** the same day.
 - **A sprite creator now lives in the factory**: a humanoid rig kit, a contact-sheet and quality-check tool, a `web.sprites` capability and a skill. It was dogfooded on Pallet Runner (pixel-identical output) and reused by Pixel Shinobi Rx. [game-factory](https://github.com/bsommers/game-factory) has 591 tests green.
-- **A common tracking format, FLX (Factory Line eXchange), was designed**, together with three companion repos built in parallel by agents: **lines** (the format, vocab packs, validator, adapters, visualizer), **gateway** (a pipeline manager that works like an API gateway for the factory's subsystems) and **foreman** (personas, machinery catalog and the central register of operations, pitfalls and learnings). All three are committed locally with a full `SPEC/` and passing tests (61, 143 and 99); none is pushed to GitHub yet.
+- **A common tracking format, FLX (Factory Line eXchange), was designed**, together with three companion repos built in parallel by agents: **lines** (the format, vocab packs, validator, adapters, visualizer), **gateway** (a pipeline manager that works like an API gateway for the factory's subsystems) and **foreman** (personas, machinery catalog and the central register of operations, pitfalls and learnings). All three are committed locally with a full `SPEC/` and passing tests (62, 143 and 99); lines, gateway and foreman have since been pushed (public); none was at the time of writing to GitHub yet.
 - **Game mechanics are now an ontology.** The `gm` vocabulary pack and the `flx.game` document name combat, defense, movement, stealth, interaction and more, link each to the factory primitive that implements it, and track implementation status. The first two instances (13 abilities for Shinobi Rx, 10 for Pallet Runner) are grounded in the real code.
 - **A secrets manager, secret-keeper (`skeeper`)**, is built and committed locally (131 tests passed, 1 skipped) so that agents can use credentials without ever seeing them. Its GitHub repo will be private.
 - **Work was split into per-repo agent sessions** with per-repo checkpoints, so each session stays small and resumable.
@@ -18,46 +18,9 @@ What needs a human next: review and merge game-factory PR #36, decide whether to
 
 ## 2. The ecosystem at a glance
 
-```mermaid
-flowchart TB
-  subgraph G["Games"]
-    SR["shinobi-rx v0.3.0"]
-    PR["pallet-runner"]
-    PSR["pixel-shinobi-rx"]
-    AL["shinobi-rx-assets"]
-  end
-  subgraph C["Factory core"]
-    GF["game-factory"]
-    GP["game-pipeline"]
-    AB["audio-build-subsys"]
-    AA["ai-audio-pipeline"]
-  end
-  subgraph X["FLX layer (new, unpublished)"]
-    FL["lines: FLX + visualizer"]
-    GW["gateway: gw"]
-    FM["foreman: personas + register"]
-  end
-  subgraph T["Tracking and ontology"]
-    GT["gantt-swarm-tracker"]
-    PS["plane-sync"]
-    OGV["ontology-graph-visualizer"]
-    OL["OntoLogic"]
-  end
-  SK["secret-keeper (new)"]
+![Ecosystem map of all catalog repos grouped by role](../docs/diagrams/ecosystem/01_ecosystem_map.svg)
 
-  GF --> SR & PR & PSR
-  AL --> SR & PR
-  PR -- unlocks --> SR
-  GF --> GP --> AB
-  GW -.-> GF & GP & AB & AA
-  GW -.-> FL
-  FM -.-> FL
-  GT -.-> FL
-  FL -.-> OGV
-  FL -.-> OL
-  GT --> PS
-  SK -.-> GW
-```
+*Figure 1: the ecosystem map, generated from `catalog/repos.json`.* ([PNG](../docs/diagrams/ecosystem/01_ecosystem_map.png), source: `docs/diagrams/ecosystem/01_ecosystem_map.py`)
 
 The full map with every edge is in [01 Ecosystem map](../handbook/01-ecosystem-map.md). Per-repo detail is in [02 Repos](../handbook/02-repos/README.md).
 
@@ -79,9 +42,9 @@ State read from git and the per-repo checkpoints at the time of writing.
 | plane-sync (private) | `main` @ `65cfd28` | pushed | 5 entries | not re-run today |
 | ontology-graph-visualizer | `main` @ `9c63653` | pushed | 4 entries | not re-run today |
 | OntoLogic | `feat/v1.9-p0-corpus` @ `de14821` | public repo; local origin is an archive | 1 entry | not re-run today |
-| game-factory-lines | `main` @ `f40eb36` | local only (planned public) | untracked `docs/diagrams/` | **61 tests pass**; `flx validate` clean on the Pallet Runner example |
-| game-factory-gateway | `main` @ `9190f28` | local only (planned public) | untracked `assets/`, `docs/assets/`, `tools/` | **143 tests pass**; `gw mechanics parry` and `gw plan` run |
-| game-factory-foreman | `main` @ `349aaac` | local only (planned public) | clean | **99 tests pass**; 6 personas, 21 machinery descriptors |
+| game-factory-lines | `main` @ `b35cac3` | pushed, public | untracked `docs/diagrams/` | **61 tests pass**; `flx validate` clean on the Pallet Runner example |
+| game-factory-gateway | `main` @ `e6549f4` | pushed, public | untracked `assets/`, `docs/assets/`, `tools/` | **143 tests pass**; `gw mechanics parry` and `gw plan` run |
+| game-factory-foreman | `main` @ `c6bf4ec` | pushed, public | clean | **99 tests pass**; 6 personas, 21 machinery descriptors |
 | secret-keeper | `main` @ `16771f8` | local only (planned **private**) | clean | **131 passed, 1 skipped**; `skeeper` runs, `skeeper backends` lists 6 local and 6 cloud stub backends |
 
 > **A correction worth knowing about.** The orchestrator's brief for this report listed the Pallet Runner sprites and the game-factory sprite creator as *uncommitted, pending review*. By the time the per-repo sessions wrote their checkpoints they had been committed: Pallet Runner sprites as `0f85cb1` (on `main`, pushed), the game-factory sprite creator as `7ac38bf` (pushed on the feature branch; PR #36 open, not merged). This report follows git.
@@ -127,31 +90,11 @@ The design is **FLX `flx/1`**: JSON documents and JSONL streams, zero-dependency
 |---|---|---|
 | [game-factory-lines](../handbook/02-repos/game-factory-lines.md) | Owns FLX; validator, adapters, visualizer | P0 complete, 61 tests. Seven document kinds (`vocab, factory, event, record, game, state, lock`) with JSON Schemas and a JSON-LD context; 8 vocab packs (`flx, gf, gp, ab, aa, fm, gw, gm`); `flx validate / project / adapt / export scene-ir / game coverage / init`; `flx serve` is a stub; the visualizer is a static swimlane page (`web/index.html`); 2 game examples; 14-document `SPEC/` |
 | [game-factory-gateway](../handbook/02-repos/game-factory-gateway.md) | Pipeline manager | P0 built, 143 tests. `gw services / mechanics / describe / call / health / plan`; four service descriptors and dialects (`gf, gp, ab, aa, bare`); policy engine; `flx:dependsOn` runs the source station first; events `gw:job.dispatched`, `gw:job.completed`, `gw:approval.*`, `gw:budget.exceeded`, `gw:policy.denied`; vendored FLX. `gw run`, `gw serve` and `gw mcp` are stubs |
-| [game-factory-foreman](../handbook/02-repos/game-factory-foreman.md) | Personas, machinery, register | 0.1.0 skeleton, 99 tests. Six personas, 21 machinery descriptors, the `foreman record / list / show / supersede / transition / ingest / index / report / validate` CLI, `fm` pack v1.2.0 (adopted by lines), records with an `x_fm` payload, vendored FLX pinned to lines `f40eb36`, LEARNINGS ingest with a seed example. HTTP and MCP surfaces are specified only |
+| [game-factory-foreman](../handbook/02-repos/game-factory-foreman.md) | Personas, machinery, register | 0.1.0 skeleton, 99 tests. Six personas, 21 machinery descriptors, the `foreman record / list / show / supersede / transition / ingest / index / report / validate` CLI, `fm` pack v1.2.0 (adopted by lines), records with an `x_fm` payload, vendored FLX pinned to lines `b35cac3`, LEARNINGS ingest with a seed example. HTTP and MCP surfaces are specified only |
 
-```mermaid
-flowchart LR
-  subgraph writers["Writers"]
-    A1["agents"]
-    A2["gateway"]
-    A3["adapters<br/>tracker, game-pipeline, audio-build"]
-    A4["foreman personas"]
-  end
-  A1 --> EV[".flx/events/&lt;writer&gt;.jsonl"]
-  A2 --> EV
-  A3 --> EV
-  A4 --> RC[".flx/records/&lt;writer&gt;.jsonl"]
-  FA[".flx/factory.json"] --> PRJ
-  EV --> PRJ["flx project"]
-  PRJ --> ST["flx.state"]
-  ST --> VZ["visualizer<br/>(factory lines per game)"]
-  ST --> SIR["Scene IR export"]
-  SIR --> OGV["ontology-graph-visualizer"]
-  RC --> REG["register index"]
-  REG --> RPT["foreman report<br/>(analyst, manager)"]
-  GM[".flx/game.json (flx.game)"] --> VZ
-  GM --> COV["flx game coverage"]
-```
+![FLX data flow across repos](../docs/diagrams/flx/02_flx_data_flow.svg)
+
+*Figure 2: FLX data flow from writers to the projection and consumers.* ([PNG](../docs/diagrams/flx/02_flx_data_flow.png), source: `docs/diagrams/flx/02_flx_data_flow.py`)
 
 ### 3.5 The game-mechanics ontology
 
@@ -299,9 +242,9 @@ sequenceDiagram
 | Pixel Shinobi Rx green | 208 tests, verify, build, `smoke:web` green (pixel-shinobi-rx checkpoint) |
 | Sprite output identical | ImageMagick AE 0 between hand-built and kit-built Pallet Runner sprites |
 | Handbook checker | 18 unit tests, `npm run verify` green (this repo) |
-| game-factory-lines | `npm test`: 61 pass, 0 fail (re-run 2026-12-20, `f40eb36`); `flx game coverage` run on both examples |
-| game-factory-gateway | `npm test`: 143 pass, 0 fail (re-run, `9190f28`); `gw mechanics parry`, `gw plan`, `gw run` and `gw serve` exercised |
-| game-factory-foreman | `npm test`: 99 pass, 0 fail (re-run, `349aaac`); `foreman personas` and `foreman machinery` exercised |
+| game-factory-lines | `npm test`: 62 pass, 0 fail (re-run 2026-12-20, `b35cac3`); `flx game coverage` run on both examples |
+| game-factory-gateway | `npm test`: 143 pass, 0 fail (re-run, `e6549f4`); `gw mechanics parry`, `gw plan`, `gw run` and `gw serve` exercised |
+| game-factory-foreman | `npm test`: 99 pass, 0 fail (re-run, `c6bf4ec`); `foreman personas` and `foreman machinery` exercised |
 | secret-keeper | `uv run pytest`: 131 passed, 1 skipped (re-run, `16771f8`); `skeeper --help` and `skeeper backends` exercised |
 
 Test counts for the older repos come from their own checkpoints and were not re-run for this report. The four new repos were re-run for the refresh.

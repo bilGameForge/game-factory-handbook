@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 778 544" width="1167" height="816">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00E5A3"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00E5A3"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#181B20"/>
+  <g id="polyline_1">
+    <path d="M 89.39 84 L 89.39 456.5" fill="none" stroke="#00E5A3" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" />
+  </g>
+  <g id="polyline_2">
+    <path d="M 343.55 84 L 343.55 275" fill="none" stroke="#00E5A3" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" />
+  </g>
+  <g id="polyline_3">
+    <path d="M 343.55 300.75 L 343.55 337.75" fill="none" stroke="#00E5A3" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" />
+  </g>
+  <g id="polyline_4">
+    <path d="M 343.55 357.5 L 343.55 456.5" fill="none" stroke="#00E5A3" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" />
+  </g>
+  <g id="polyline_5">
+    <path d="M 482.63 84 L 482.63 456.5" fill="none" stroke="#00E5A3" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" />
+  </g>
+  <g id="polyline_6">
+    <path d="M 682.36 84 L 682.36 456.5" fill="none" stroke="#00E5A3" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" />
+  </g>
+  <g id="polyline_7">
+    <path d="M 326.55 278 L 499.63 278 L 499.63 393.5 L 326.55 393.5 L 326.55 278" fill="none" stroke="#00E5A3" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="polyline_9">
+    <path d="M 326.55 336.75 L 499.63 336.75" fill="none" stroke="#00E5A3" stroke-width="1" stroke-dasharray="6,4" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_10">
+    <path d="M 490.63 407.5 L 613.36 407.5 L 622.36 416.5 L 622.36 436.5 L 490.63 436.5 Z" fill="#2B313B" stroke="#00E5A3" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polyline_11">
+    <path d="M 613.36 407.5 L 613.36 416.5 L 622.36 416.5" fill="none" stroke="#00E5A3" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_12">
+    <path d="M 338.55 165 L 348.55 165 L 348.55 383.5 L 338.55 383.5 Z" fill="#2B313B" stroke="#00E5A3" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_13">
+    <path d="M 477.63 198 L 487.63 198 L 487.63 383.5 L 477.63 383.5 Z" fill="#2B313B" stroke="#00E5A3" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_8">
+    <path d="M 326.55 278 L 357.39 278 L 357.39 291.75 L 351.39 297.75 L 326.55 297.75 Z" fill="#2B313B" stroke="#00E5A3" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_39">
+    <path d="M 329.55 279 L 348.39 279 L 348.39 296.75 L 329.55 296.75 Z" fill="#2B313B" />
+  </g>
+  <g id="polygon_42">
+    <path d="M 331.55 338.75 L 388.9 338.75 L 388.9 356.5 L 331.55 356.5 Z" fill="#2B313B" />
+  </g>
+  <path d="M 89.39 110 L 119.39 110 L 119.39 132 L 95.87 132" fill="none" stroke="#00E5A3" stroke-width="1.4" />
+  <path d="M 89.39 132 L 97.49 128.76 L 97.49 135.24 Z" fill="#00E5A3" />
+  <path d="M 89.39 165 L 332.07 165" fill="none" stroke="#00E5A3" stroke-width="1.4" />
+  <path d="M 338.55 165 L 330.45 168.24 L 330.45 161.76 Z" fill="#00E5A3" />
+  <path d="M 348.55 198 L 471.15 198" fill="none" stroke="#00E5A3" stroke-width="1.4" />
+  <path d="M 477.63 198 L 469.53 201.24 L 469.53 194.76 Z" fill="#00E5A3" />
+  <path d="M 487.63 231 L 675.88 231" fill="none" stroke="#00E5A3" stroke-width="1.4" />
+  <path d="M 682.36 231 L 674.26 234.24 L 674.26 227.76 Z" fill="#00E5A3" />
+  <path d="M 682.36 264 L 487.63 264" fill="none" stroke="#00E5A3" stroke-width="1.4" stroke-dasharray="5,5" />
+  <path d="M 495.73 260.76 L 487.63 264 L 495.73 267.24" fill="none" stroke="#00E5A3" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round" />
+  <path d="M 477.63 326.75 L 348.55 326.75" fill="none" stroke="#00E5A3" stroke-width="1.4" stroke-dasharray="5,5" />
+  <path d="M 356.65 323.51 L 348.55 326.75 L 356.65 329.99" fill="none" stroke="#00E5A3" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round" />
+  <path d="M 477.63 383.5 L 348.55 383.5" fill="none" stroke="#00E5A3" stroke-width="1.4" stroke-dasharray="5,5" />
+  <path d="M 356.65 380.26 L 348.55 383.5 L 356.65 386.74" fill="none" stroke="#00E5A3" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round" />
+  <g id="shape_14">
+    <rect x="40" y="40" width="98.78" height="44" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-agent" transform="translate(81.03, 44.84) scale(0.696667)">
+  <rect x="4" y="8" width="16" height="12" rx="3" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="12" y1="4" x2="12" y2="8" stroke="#00E5A3" stroke-width="2"/>
+  <circle cx="12" cy="3" r="1.5" fill="#00E5A3"/>
+  <circle cx="9" cy="13" r="1.5" fill="#00E5A3"/>
+  <circle cx="15" cy="13" r="1.5" fill="#00E5A3"/>
+  <line x1="8" y1="17" x2="16" y2="17" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="89.39" y="75.83" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Repo agent</text>
+  </g>
+  <g id="shape_15">
+    <rect x="281.88" y="40" width="123.34" height="44" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(335.19, 44.84) scale(0.696667)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="343.55" y="75.83" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Handbook repo</text>
+  </g>
+  <g id="shape_16">
+    <rect x="433.22" y="40" width="98.82" height="44" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-inspection" transform="translate(474.27, 44.84) scale(0.696667)">
+  <circle cx="10" cy="10" r="6" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="14.5" y1="14.5" x2="20" y2="20" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 7.5 10 L 9.5 12 L 13 8" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="482.63" y="75.83" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">sync-check</text>
+  </g>
+  <g id="shape_17">
+    <rect x="627.19" y="40" width="110.34" height="44" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-cluster" transform="translate(674, 44.84) scale(0.696667)">
+  <rect x="3" y="13" width="7" height="7" rx="1" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <rect x="14" y="13" width="7" height="7" rx="1" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <rect x="8.5" y="3" width="7" height="7" rx="1" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="12" y1="10" x2="6.5" y2="13" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="12" y1="10" x2="17.5" y2="13" stroke="#00E5A3" stroke-width="2"/>
+</g>
+    <text x="682.36" y="75.83" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Sibling repos</text>
+  </g>
+  <g id="text_32">
+    <text x="125.39" y="125.13" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="start">change CLI or status</text>
+  </g>
+  <g id="text_33">
+    <text x="213.97" y="157.63" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="middle">edit handbook/02-repos/&lt;id&gt;.md + catalog</text>
+  </g>
+  <g id="text_34">
+    <text x="413.09" y="190.63" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="middle">npm run verify</text>
+  </g>
+  <g id="text_35">
+    <text x="585" y="223.63" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="middle">read README, git HEAD, dates</text>
+  </g>
+  <g id="text_36">
+    <text x="585" y="256.63" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="middle">backlink, last commit</text>
+  </g>
+  <g id="text_37">
+    <text x="413.09" y="319.38" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="middle">exit 0</text>
+  </g>
+  <g id="text_38">
+    <text x="413.09" y="376.13" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="middle">exit 1 + list</text>
+  </g>
+  <g id="text_40">
+    <text x="332.55" y="291.66" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" text-anchor="start">alt</text>
+  </g>
+  <g id="text_41">
+    <text x="365.39" y="291.66" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">[ok]</text>
+  </g>
+  <g id="text_43">
+    <text x="334.55" y="351.41" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">[problems]</text>
+  </g>
+  <g id="text_44">
+    <text x="497.63" y="426.13" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="start">never edits any repo</text>
+  </g>
+  <g id="caption_45">
+    <text x="59.42" y="499.03" xml:space="preserve" fill="#F0F3F6" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="63.34" lengthAdjust="spacingAndGlyphs">Figure 7:</text>
+    <text x="122.76" y="499.03" xml:space="preserve" fill="#F0F3F6" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="595.34" lengthAdjust="spacingAndGlyphs"> the sync loop. The checker only reads sibling repos; humans and agents write the pages.</text>
+  </g>
+</svg>

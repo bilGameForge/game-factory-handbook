@@ -19,24 +19,9 @@ Each is reasonable alone, but there was no common place to see which secrets exi
 
 ## The design
 
-```mermaid
-flowchart LR
-  subgraph store["Backends (one active per secret)"]
-    SD["systemd-creds (default)"]
-    GPG["gpg"]
-    FILE["file 0600"]
-    ENV["env"]
-    KR["keyring"]
-    CMD["command"]
-    CLOUD["6 cloud stubs: GCP, AWS, Azure,<br/>Vault, 1Password, Bitwarden"]
-  end
-  MAN["project manifest<br/>names only, no values"] --> SK
-  store --> SK["skeeper"]
-  SK -- "exec injection" --> CHILD["child process<br/>(factory, gw, audio-build, ...)"]
-  AGENT["AI agent"] -- "runs: skeeper exec --only name -- cmd" --> SK
-  AGENT -. "never sees values" .- CHILD
-  SK --> AUD["audit log (names, not values)"]
-```
+![Secrets flow with skeeper exec injection](../docs/diagrams/security/04_secrets_flow.svg)
+
+*Figure 4: secrets flow.* ([PNG](../docs/diagrams/security/04_secrets_flow.png), source: `docs/diagrams/security/04_secrets_flow.py`)
 
 - **Exec injection.** `skeeper exec --only <name> -- <command>` (or `--manifest .`) starts the command and places the needed secrets in the child's environment. The agent sees the command's output, never the key. Output is scanned and redacted where possible.
 - **Manifest.** A project declares which secret *names* it needs in a `secrets.manifest.toml`; `skeeper manifest check .` reports what is missing. The manifest holds no values and is safe to commit.

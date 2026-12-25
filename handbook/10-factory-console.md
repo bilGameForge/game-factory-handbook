@@ -51,14 +51,12 @@ Retro presets cover NES, SNES, GB, GBC, GBA, Genesis, N64, PS1, PS2 and Dreamcas
 
 ## Implementation boundary and backlog
 
-The initial console uses versioned JSON, a private inventory snapshot, a two-second polling viewer and a loopback listener. A trusted SSH tunnel provides access from a second machine. The dashboard cannot launch jobs or modify the plan. The CLI supports deliberate edits, external builders and emulator previews.
+The loopback dashboard defaults to viewing. Follow the [live controls guide](https://github.com/bilGameForge/game-factory/blob/b9967cc391f404ca26ef5fb175ade16853c397c0/docs/CONSOLE.md#live-controls) for a private editable copy. Keep the operator key outside the project. Save checks plan revisions. Restrict worker and builder IDs and enforce gateway approvals and spending limits in trusted wrappers. Watch restarts only the session emulator after a matching successful build with a changed artifact within budget. Test failure handling before enabling real work.
 
 | Follow-up | Acceptance test |
 | --- | --- |
 | Long-running coordinator and event streaming | Reconnect after restart without double-counting events. Redact logs and distinguish stale workers from failed work. |
 | Asset dependency graph and profile-specific export | Change an input and identify only affected exports. Compare measured memory maps, bundle totals and platform constraints. |
-| Browser editing and dispatch | Require authenticated access, reject stale writes and propagate gateway approvals and cost limits. |
-| Emulator watch and reload | Replace only the process launched by this session after a successful matching build. Keep the old session on a failed build. |
 | Milestone, issue and workflow drill-down | Keep private data isolated, identify inaccessible repositories and retain provenance for every blocker. |
 
 These follow-ups are design requirements from the console exploration. They are not available commands.

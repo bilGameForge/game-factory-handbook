@@ -7,14 +7,14 @@ Every ecosystem repo whose catalog entry has `expects_backlink: true` should poi
 Put this line near the top of the repo's `README.md`, right after the title and one-line description:
 
 ```markdown
-> **Part of the Game Factory ecosystem** — see the [Game Factory Handbook](https://github.com/bsommers/game-factory-handbook) for how this repo fits with the others.
+> **Part of the Game Factory ecosystem** — see the [Game Factory Handbook](https://github.com/bilGameForge/game-factory-handbook) for how this repo fits with the others.
 ```
 
 Rules:
 
-- Keep the URL exactly `https://github.com/bsommers/game-factory-handbook` (the checker matches it, case-insensitively).
+- Keep the URL exactly `https://github.com/bilGameForge/game-factory-handbook` (the checker matches it, case-insensitively).
 - One line, no badges needed.
-- If you can, link your own page too: `https://github.com/bsommers/game-factory-handbook/blob/HEAD/handbook/02-repos/<repo-id>.md`.
+- If you can, link your own page too: `https://github.com/bilGameForge/game-factory-handbook/blob/HEAD/handbook/02-repos/<repo-id>.md`.
 
 ## Also add the agent clause
 

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| GitHub | [bsommers/game-factory](https://github.com/bsommers/game-factory) |
+| GitHub | [bilGameForge/game-factory](https://github.com/bilGameForge/game-factory) |
 | Local sibling | `game-factory` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `game-factory` |
 | Role | game-tool |
@@ -39,14 +39,14 @@ It was extracted from the KASEKRIEG: RAT OPS game and grows by the rule "save to
 
 Start with the README, then `AGENTS.md` (how an agent drives it) and `docs/SURFACES.md`.
 
-- [`README.md`](https://github.com/bsommers/game-factory/blob/HEAD/README.md)
-- [`AGENTS.md`](https://github.com/bsommers/game-factory/blob/HEAD/AGENTS.md)
-- [`docs/SURFACES.md`](https://github.com/bsommers/game-factory/blob/HEAD/docs/SURFACES.md)
-- [`docs/KITS.md`](https://github.com/bsommers/game-factory/blob/HEAD/docs/KITS.md)
-- [`docs/FACTORY-TOOLS.md`](https://github.com/bsommers/game-factory/blob/HEAD/docs/FACTORY-TOOLS.md)
-- [`docs/LEARNINGS.md`](https://github.com/bsommers/game-factory/blob/HEAD/docs/LEARNINGS.md)
-- [`docs/GUIDE.md`](https://github.com/bsommers/game-factory/blob/HEAD/docs/GUIDE.md)
-- [`docs/CHECKPOINT.md`](https://github.com/bsommers/game-factory/blob/HEAD/docs/CHECKPOINT.md)
+- [`README.md`](https://github.com/bilGameForge/game-factory/blob/HEAD/README.md)
+- [`AGENTS.md`](https://github.com/bilGameForge/game-factory/blob/HEAD/AGENTS.md)
+- [`docs/SURFACES.md`](https://github.com/bilGameForge/game-factory/blob/HEAD/docs/SURFACES.md)
+- [`docs/KITS.md`](https://github.com/bilGameForge/game-factory/blob/HEAD/docs/KITS.md)
+- [`docs/FACTORY-TOOLS.md`](https://github.com/bilGameForge/game-factory/blob/HEAD/docs/FACTORY-TOOLS.md)
+- [`docs/LEARNINGS.md`](https://github.com/bilGameForge/game-factory/blob/HEAD/docs/LEARNINGS.md)
+- [`docs/GUIDE.md`](https://github.com/bilGameForge/game-factory/blob/HEAD/docs/GUIDE.md)
+- [`docs/CHECKPOINT.md`](https://github.com/bilGameForge/game-factory/blob/HEAD/docs/CHECKPOINT.md)
 
 ## Integration points
 

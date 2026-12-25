@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| GitHub | [bsommers/audio-build-subsys](https://github.com/bsommers/audio-build-subsys) |
+| GitHub | [bilGameForge/audio-build-subsys](https://github.com/bilGameForge/audio-build-subsys) |
 | Local sibling | `audio-build-subsys` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `audio-build-subsys` |
 | Role | audio |
@@ -33,11 +33,11 @@ A TOML manifest (`schema=1`) lists `[[asset]]` entries of kind `song|music|sting
 
 The documentation index is `docs/README.md`; start with the quickstart.
 
-- [`README.md`](https://github.com/bsommers/audio-build-subsys/blob/HEAD/README.md)
-- [`AGENTS.md`](https://github.com/bsommers/audio-build-subsys/blob/HEAD/AGENTS.md)
-- [`docs/quickstart.md`](https://github.com/bsommers/audio-build-subsys/blob/HEAD/docs/quickstart.md)
-- [`docs/architecture.md`](https://github.com/bsommers/audio-build-subsys/blob/HEAD/docs/architecture.md)
-- [`docs/README.md`](https://github.com/bsommers/audio-build-subsys/blob/HEAD/docs/README.md)
+- [`README.md`](https://github.com/bilGameForge/audio-build-subsys/blob/HEAD/README.md)
+- [`AGENTS.md`](https://github.com/bilGameForge/audio-build-subsys/blob/HEAD/AGENTS.md)
+- [`docs/quickstart.md`](https://github.com/bilGameForge/audio-build-subsys/blob/HEAD/docs/quickstart.md)
+- [`docs/architecture.md`](https://github.com/bilGameForge/audio-build-subsys/blob/HEAD/docs/architecture.md)
+- [`docs/README.md`](https://github.com/bilGameForge/audio-build-subsys/blob/HEAD/docs/README.md)
 
 ## Integration points
 

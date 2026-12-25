@@ -47,4 +47,4 @@ Point the agent at the repo you are working in and tell it to read that repo's `
 
 ## Where things live
 
-All ecosystem repos live under `https://github.com/bsommers/<repo>`. Locally they are siblings (some nested); [catalog/repos.json](../catalog/repos.json) records the relative paths and `HANDBOOK_SRC_ROOT` tells the sync checker where to look.
+All ecosystem repos live under `https://github.com/bilGameForge/<repo>`. Locally they are siblings (some nested); [catalog/repos.json](../catalog/repos.json) records the relative paths and `HANDBOOK_SRC_ROOT` tells the sync checker where to look.

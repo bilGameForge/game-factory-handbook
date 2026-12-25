@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { validateCatalog, runSyncCheck, extractLinks, githubSlug, main, parseArgs } from '../scripts/sync-check.mjs';
 
 const SCRIPT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../scripts/sync-check.mjs');
-const URL_ = 'https://github.com/bsommers/game-factory-handbook';
+const URL_ = 'https://github.com/bilGameForge/game-factory-handbook';
 
 function tmp() {
   return fs.mkdtempSync(path.join(os.tmpdir(), 'gfh-test-'));

@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "handbook": "https://github.com/bsommers/game-factory-handbook",
+  "handbook": "https://github.com/bilGameForge/game-factory-handbook",
   "note": "local paths are relative to HANDBOOK_SRC_ROOT (default: the parent directory of the handbook checkout). github is null when the repo is not on GitHub. published:false means the repo exists locally with commits but has not been pushed yet; the github URL is then the planned name. verified records the HEAD and test result last checked by the handbook.",
   "repos": [
     {
       "id": "game-factory",
-      "github": "https://github.com/bsommers/game-factory",
+      "github": "https://github.com/bilGameForge/game-factory",
       "local": "game-factory",
       "role": "game-tool",
       "status": "active",
@@ -42,7 +42,7 @@
     },
     {
       "id": "audio-build-subsys",
-      "github": "https://github.com/bsommers/audio-build-subsys",
+      "github": "https://github.com/bilGameForge/audio-build-subsys",
       "local": "audio-build-subsys",
       "role": "audio",
       "status": "active",
@@ -60,7 +60,7 @@
     },
     {
       "id": "ai-audio-pipeline",
-      "github": "https://github.com/bsommers/ai-audio-pipeline",
+      "github": "https://github.com/bilGameForge/ai-audio-pipeline",
       "local": "ai-audio-pipeline",
       "role": "audio",
       "status": "active",
@@ -206,7 +206,7 @@
     },
     {
       "id": "game-factory-lines",
-      "github": "https://github.com/bsommers/game-factory-lines",
+      "github": "https://github.com/bilGameForge/game-factory-lines",
       "local": "game-factory-lines",
       "role": "format",
       "status": "active",
@@ -228,7 +228,7 @@
     },
     {
       "id": "game-factory-gateway",
-      "github": "https://github.com/bsommers/game-factory-gateway",
+      "github": "https://github.com/bilGameForge/game-factory-gateway",
       "local": "game-factory-gateway",
       "role": "gateway",
       "status": "active",
@@ -250,7 +250,7 @@
     },
     {
       "id": "game-factory-foreman",
-      "github": "https://github.com/bsommers/game-factory-foreman",
+      "github": "https://github.com/bilGameForge/game-factory-foreman",
       "local": "game-factory-foreman",
       "role": "foreman",
       "status": "active",

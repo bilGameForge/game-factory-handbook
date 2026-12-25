@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| GitHub | [bsommers/game-factory-gateway](https://github.com/bsommers/game-factory-gateway) (public, pushed 2026-12-20) |
+| GitHub | [bilGameForge/game-factory-gateway](https://github.com/bilGameForge/game-factory-gateway) (public, pushed 2026-12-20) |
 | Local sibling | `game-factory-gateway` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `game-factory-gateway` |
 | Role | gateway |
@@ -35,9 +35,9 @@ The **pipeline manager**: an API gateway and a very small local service mesh in 
 
 Start with `SPEC/README.md` (descriptor format, dialect mapping tables, routing and policy, orchestration, threat model, roadmap).
 
-- [`README.md`](https://github.com/bsommers/game-factory-gateway/blob/HEAD/README.md)
-- [`SPEC/README.md`](https://github.com/bsommers/game-factory-gateway/blob/HEAD/SPEC/README.md)
-- [`AGENTS.md`](https://github.com/bsommers/game-factory-gateway/blob/HEAD/AGENTS.md)
+- [`README.md`](https://github.com/bilGameForge/game-factory-gateway/blob/HEAD/README.md)
+- [`SPEC/README.md`](https://github.com/bilGameForge/game-factory-gateway/blob/HEAD/SPEC/README.md)
+- [`AGENTS.md`](https://github.com/bilGameForge/game-factory-gateway/blob/HEAD/AGENTS.md)
 
 _These links start working once the repo is pushed._
 

@@ -169,7 +169,7 @@
   <line x1="5.5" y1="12" x2="8.5" y2="12" stroke="#00E5A3" stroke-width="2"/>
   <line x1="15.5" y1="12" x2="18.5" y2="12" stroke="#00E5A3" stroke-width="2"/>
 </g>
-    <text x="1975" y="179.67" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="1975" dy="0">audio-build-subsys</tspan> <tspan x="1975" dy="15.6">audio · active</tspan></text>
+    <text x="1975" y="179.67" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="1975" dy="0">audio-build-subsys</tspan> <tspan x="1975" dy="15.6">audio · released</tspan></text>
   </g>
   <g id="ai-audio-pipeline">
     <rect x="1540" y="276" width="210" height="72" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />

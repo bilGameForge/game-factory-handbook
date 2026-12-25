@@ -3,6 +3,7 @@
 ## Unreleased
 - Describe the level forge (`levelforge.*`) on the game-factory page.
 - Add the Factory Console guide, planning vocabulary and target handoffs.
+- audio-build-subsys: status `released` after its v0.1.0 release; page, index row and ecosystem map updated.
 
 ### Docs
 

@@ -4,6 +4,7 @@ One page per repo. Each lists purpose, status, entry points, key docs, integrati
 
 | Repo | Role | Status | Visibility | Summary |
 |---|---|---|---|---|
+| [game-skills](game-skills.md) | game-tool | active | public | Game factory and game development skills for Claude Code, Codex, Antigravity and Cursor / Grok Build. |
 | [game-factory](game-factory.md) | game-tool | active | public | Capability registry, CLI/HTTP/MCP surfaces, kits, skills and the web/Godot scaffolds every game is built from. |
 | [game-pipeline](game-pipeline.md) | pipeline | active | unpublished | YAML-manifest asset pipeline: cached, cost-capped stages from reference art to models, environments, audio and video. |
 | [audio-build-subsys](audio-build-subsys.md) | audio | active | public | Music, SFX and speech builds from a TOML manifest with cost previews, sidecar provenance and a lock file. |

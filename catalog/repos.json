@@ -107,6 +107,23 @@
       "expects_backlink": true
     },
     {
+      "id": "game-skills",
+      "github": "https://github.com/bsommers/game-skills",
+      "local": "game-skills",
+      "role": "game-tool",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Game factory and game development skills for Claude Code, Codex, Antigravity and Cursor / Grok Build.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "docs/CATALOG.md",
+        "docs/PLAN.md"
+      ],
+      "handbook_page": "handbook/02-repos/game-skills.md",
+      "expects_backlink": true
+    },
+    {
       "id": "ontology-graph-visualizer",
       "github": "https://github.com/bsommers/ontology-graph-visualizer",
       "local": "../graphics/ontology-graph-visualizer",

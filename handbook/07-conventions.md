@@ -2,6 +2,18 @@
 
 Short rules that make every repo in the ecosystem feel the same to an agent or a human. New repos follow them from the first commit.
 
+## Coordination
+
+**Everything stays coordinated.** This binds humans and AI agents alike. Repos, [skills](https://github.com/bsommers/game-skills) and this handbook describe one system.
+
+| When you change | Also update, in the same working session |
+|---|---|
+| a command, flag, format, paid behaviour or workflow | the skills that describe it, in [game-skills](02-repos/game-skills.md) |
+| a repo's purpose, entry points, status or integrations | its page under [02-repos](02-repos/README.md) and `catalog/repos.json` |
+| a factory skill in `game-factory/skills/` | the imported copy (`scripts/import-game-factory.py` in game-skills) |
+
+New game skills go in game-skills. Factory skills tied to game-factory capabilities are the exception until phase 4 of the game-skills plan. If you cannot make the other change yourself, write "game-skills update needed" or "Handbook update needed" in your pull request or checkpoint.
+
 ## Envelope and exit codes
 
 Every capability and every new CLI returns the same envelope:

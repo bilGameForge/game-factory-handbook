@@ -73,7 +73,7 @@ The authoritative list is [catalog/repos.json](catalog/repos.json); each has a p
 | Group | Repos |
 |---|---|
 | Games | [shinobi-rx](handbook/02-repos/shinobi-rx.md), [pallet-runner](handbook/02-repos/pallet-runner.md), [pixel-shinobi-rx](handbook/02-repos/pixel-shinobi-rx.md) |
-| Factory core and pipelines | [game-factory](handbook/02-repos/game-factory.md), [game-pipeline](handbook/02-repos/game-pipeline.md), [audio-build-subsys](handbook/02-repos/audio-build-subsys.md), [ai-audio-pipeline](handbook/02-repos/ai-audio-pipeline.md), [shinobi-rx-assets](handbook/02-repos/shinobi-rx-assets.md) |
+| Factory core and pipelines | [game-factory](handbook/02-repos/game-factory.md), [game-skills](handbook/02-repos/game-skills.md), [game-pipeline](handbook/02-repos/game-pipeline.md), [audio-build-subsys](handbook/02-repos/audio-build-subsys.md), [ai-audio-pipeline](handbook/02-repos/ai-audio-pipeline.md), [shinobi-rx-assets](handbook/02-repos/shinobi-rx-assets.md) |
 | FLX layer (new) | [game-factory-lines](handbook/02-repos/game-factory-lines.md), [game-factory-gateway](handbook/02-repos/game-factory-gateway.md), [game-factory-foreman](handbook/02-repos/game-factory-foreman.md) |
 | Tracking | [gantt-swarm-tracker](handbook/02-repos/gantt-swarm-tracker.md), [plane-sync](handbook/02-repos/plane-sync.md) |
 | Ontology tooling | [ontology-graph-visualizer](handbook/02-repos/ontology-graph-visualizer.md), [ontologic](handbook/02-repos/ontologic.md) |

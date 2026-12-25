@@ -2,6 +2,10 @@
 
 This repo is the central documentation for the game-factory ecosystem. Plain Markdown, generated diagrams-as-code figures (Mermaid only for small flows), no build step. Start at [README.md](README.md).
 
+## Everything stays coordinated
+
+This handbook leads the ecosystem. Read [Coordination](handbook/07-conventions.md#coordination): tools, [game-skills](https://github.com/bsommers/game-skills) and these pages change together, whether a human or an agent makes the change. When you record a change to a repo here, check whether a skill describes it.
+
 ## Working in this repo
 
 - `npm test` runs the checker's unit tests; `npm run verify` = tests + `node scripts/sync-check.mjs --report-only`. Run it before finishing; it must be green.
@@ -22,4 +26,4 @@ This repo is the central documentation for the game-factory ecosystem. Plain Mar
 
 ## Keep the Game Factory Handbook current
 
-This repo is part of the Game Factory ecosystem, documented in the [Game Factory Handbook](https://github.com/bsommers/game-factory-handbook). When you change this repo's **purpose, CLI or entry points, status (for example released, published, renamed, made private), or its integration with other ecosystem repos**, update this repo's page in the handbook (`handbook/02-repos/<repo-id>.md`) and its entry in `catalog/repos.json`, in the same working session, and note it in your checkpoint. If you cannot edit the handbook from here, write the needed change in your checkpoint or hand-off under "Handbook update needed" so the orchestrator applies it. New repos: add a catalog entry, a page, and the README backlink (see the handbook's `docs/BACKLINK.md`). Never put secrets, build-host names or home-directory paths in handbook pages.
+This repo is part of the Game Factory ecosystem, documented in the [Game Factory Handbook](https://github.com/bsommers/game-factory-handbook). When you change this repo's **purpose, CLI or entry points, status (for example released, published, renamed, made private), or its integration with other ecosystem repos**, update this repo's page in the handbook (`handbook/02-repos/<repo-id>.md`) and its entry in `catalog/repos.json`, in the same working session, and note it in your checkpoint. If you cannot edit the handbook from here, write the needed change in your checkpoint or hand-off under "Handbook update needed" so the orchestrator applies it. New repos: add a catalog entry, a page, and the README backlink (see the handbook's `docs/BACKLINK.md`). Never put secrets, build-host names or home-directory paths in handbook pages. Skills in [game-skills](https://github.com/bsommers/game-skills) change in the same session as the behaviour they describe.

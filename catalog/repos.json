@@ -19,7 +19,8 @@
         "docs/FACTORY-TOOLS.md",
         "docs/LEARNINGS.md",
         "docs/GUIDE.md",
-        "docs/CHECKPOINT.md"
+        "docs/CHECKPOINT.md",
+        "docs/CONSOLE.md"
       ],
       "handbook_page": "handbook/02-repos/game-factory.md",
       "expects_backlink": true
@@ -118,7 +119,8 @@
         "README.md",
         "AGENTS.md",
         "docs/CATALOG.md",
-        "docs/PLAN.md"
+        "docs/PLAN.md",
+        "skills/production/factory-console/SKILL.md"
       ],
       "handbook_page": "handbook/02-repos/game-skills.md",
       "expects_backlink": true
@@ -238,7 +240,8 @@
       "docs": [
         "README.md",
         "SPEC/README.md",
-        "AGENTS.md"
+        "AGENTS.md",
+        "SPEC/09-integration.md"
       ],
       "handbook_page": "handbook/02-repos/game-factory-lines.md",
       "expects_backlink": true
@@ -260,7 +263,8 @@
       "docs": [
         "README.md",
         "SPEC/README.md",
-        "AGENTS.md"
+        "AGENTS.md",
+        "services/game-factory.service.json"
       ],
       "handbook_page": "handbook/02-repos/game-factory-gateway.md",
       "expects_backlink": true
@@ -282,7 +286,8 @@
       "docs": [
         "README.md",
         "SPEC/README.md",
-        "AGENTS.md"
+        "AGENTS.md",
+        "personas/designer.md"
       ],
       "handbook_page": "handbook/02-repos/game-factory-foreman.md",
       "expects_backlink": true

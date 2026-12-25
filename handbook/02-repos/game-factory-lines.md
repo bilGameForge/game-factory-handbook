@@ -1,5 +1,7 @@
 # game-factory-lines
 
+[Console handoff](../10-factory-console.md) — Maps the console design vocabulary to FLX and supplies pipeline adapters.
+
 > Owns FLX (Factory Line eXchange): vocab packs, factory graph, events, records, game model, validator and the factory-line visualizer.
 
 | | |

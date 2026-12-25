@@ -161,3 +161,7 @@ An optional later phase exports the FLX core vocabulary to an [OntoLogic](02-rep
 | `mechanics.*` capabilities (proposed) | [game-factory](02-repos/game-factory.md) |
 
 See the [glossary](08-glossary.md) for terms.
+
+## Design vocabulary and build targets
+
+See [Factory Console](10-factory-console.md). The gm 1.1.0 pack adds StoryBeat and GameplayLoop. The gf 1.1.0 pack adds DesignTask, BuildTarget and LaunchProfile. These describe intent, with links to existing characters, levels, actions and stations. Keep execution events and mechanic evidence in their existing FLX documents. The new vocabulary does not change the flx/1 wire format.

@@ -61,6 +61,7 @@ Sibling repos: see the catalog or the [repo index](handbook/02-repos/README.md).
 | [07 Conventions](handbook/07-conventions.md) | Envelope, exit codes, `--json`, zero-dependency, `SPEC/` layout, hygiene rules |
 | [08 Glossary](handbook/08-glossary.md) | Terms and acronyms |
 | [09 Maintenance](handbook/09-maintenance.md) | How the handbook stays in sync with the repos |
+| [10 Factory Console](handbook/10-factory-console.md) | Plan story and gameplay, monitor FLX and verify platform builds |
 
 ## Reports
 

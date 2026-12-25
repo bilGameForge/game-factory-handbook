@@ -5,11 +5,11 @@
   "type": "module",
   "license": "Apache-2.0",
   "author": "Bill Sommers",
-  "repository": { "type": "git", "url": "git+https://github.com/bsommers/game-factory-handbook.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/bilGameForge/game-factory-handbook.git" },
   "engines": { "node": ">=20" },
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test",
     "sync-check": "node scripts/sync-check.mjs",
-    "verify": "node --test test/ && node scripts/sync-check.mjs --report-only"
+    "verify": "node --test && node scripts/sync-check.mjs --report-only"
   }
 }

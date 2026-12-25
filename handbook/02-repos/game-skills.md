@@ -1,14 +1,14 @@
 # game-skills
 
-[game-skills](https://github.com/bsommers/game-skills) is an active public repository in the game-tool role. Its default checkout directory is `game-skills`.
+[game-skills](https://github.com/bilGameForge/game-skills) is an active public repository in the game-tool role. Its default checkout directory is `game-skills`.
 
 It holds the game factory's skills, sorted by type under `skills/<type>/`, for Claude Code, Codex, Antigravity and Cursor / Grok Build. Install them into a game project with `python3 scripts/install.py --project <dir> --harness all`.
 
 ## Key docs
 
-- [Catalog by type](https://github.com/bsommers/game-skills/blob/HEAD/docs/CATALOG.md), including proposed skills
-- [Plan](https://github.com/bsommers/game-skills/blob/HEAD/docs/PLAN.md)
-- [README](https://github.com/bsommers/game-skills/blob/HEAD/README.md) and [agent instructions](https://github.com/bsommers/game-skills/blob/HEAD/AGENTS.md)
+- [Catalog by type](https://github.com/bilGameForge/game-skills/blob/HEAD/docs/CATALOG.md), including proposed skills
+- [Plan](https://github.com/bilGameForge/game-skills/blob/HEAD/docs/PLAN.md)
+- [README](https://github.com/bilGameForge/game-skills/blob/HEAD/README.md) and [agent instructions](https://github.com/bilGameForge/game-skills/blob/HEAD/AGENTS.md)
 
 ## Integration
 

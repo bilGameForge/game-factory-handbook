@@ -4,7 +4,7 @@ Short rules that make every repo in the ecosystem feel the same to an agent or a
 
 ## Coordination
 
-**Everything stays coordinated.** This binds humans and AI agents alike. Repos, [skills](https://github.com/bsommers/game-skills) and this handbook describe one system.
+**Everything stays coordinated.** This binds humans and AI agents alike. Repos, [skills](https://github.com/bilGameForge/game-skills) and this handbook describe one system.
 
 | When you change | Also update, in the same working session |
 |---|---|

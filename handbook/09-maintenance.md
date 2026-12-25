@@ -29,7 +29,7 @@ flowchart LR
 
 ## The three links
 
-1. **Repo to handbook (backlink).** Every repo that `expects_backlink` has one line in its README pointing at `https://github.com/bsommers/game-factory-handbook`. Exact snippet: [docs/BACKLINK.md](../docs/BACKLINK.md).
+1. **Repo to handbook (backlink).** Every repo that `expects_backlink` has one line in its README pointing at `https://github.com/bilGameForge/game-factory-handbook`. Exact snippet: [docs/BACKLINK.md](../docs/BACKLINK.md).
 2. **Agent clause.** Every repo's `AGENTS.md` carries the paragraph in [AGENTS.md](../AGENTS.md): when you change purpose, CLI or status, update the handbook page (and the catalog if it is a new repo).
 3. **Handbook to repo (catalog).** [catalog/repos.json](../catalog/repos.json) lists every repo with GitHub URL, local relative path, role, status, visibility, docs entry points, handbook page and whether it should link back.
 

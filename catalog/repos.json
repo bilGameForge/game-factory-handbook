@@ -22,23 +22,27 @@
         "docs/CHECKPOINT.md"
       ],
       "handbook_page": "handbook/02-repos/game-factory.md",
-      "expects_backlink": true
+      "expects_backlink": true,
+      "bootstrap": "core"
     },
     {
       "id": "game-pipeline",
-      "github": null,
+      "github": "https://github.com/bsommers/game-pipeline",
       "local": "game-pipeline",
       "role": "pipeline",
       "status": "active",
-      "visibility": "unpublished",
+      "visibility": "private",
       "summary": "YAML-manifest asset pipeline: cached, cost-capped stages from reference art to models, environments, audio and video.",
       "docs": [
         "README.md",
+        "AGENTS.md",
         "docs/LEARNINGS.md",
         "docs/CHECKPOINT.md"
       ],
       "handbook_page": "handbook/02-repos/game-pipeline.md",
-      "expects_backlink": true
+      "expects_backlink": true,
+      "published": true,
+      "bootstrap": "pipeline"
     },
     {
       "id": "audio-build-subsys",
@@ -56,7 +60,8 @@
         "docs/README.md"
       ],
       "handbook_page": "handbook/02-repos/audio-build-subsys.md",
-      "expects_backlink": true
+      "expects_backlink": true,
+      "bootstrap": "audio"
     },
     {
       "id": "ai-audio-pipeline",
@@ -73,7 +78,8 @@
         "docs/running.md"
       ],
       "handbook_page": "handbook/02-repos/ai-audio-pipeline.md",
-      "expects_backlink": true
+      "expects_backlink": true,
+      "bootstrap": "audio"
     },
     {
       "id": "gantt-swarm-tracker",
@@ -224,7 +230,8 @@
         "AGENTS.md"
       ],
       "handbook_page": "handbook/02-repos/game-factory-lines.md",
-      "expects_backlink": true
+      "expects_backlink": true,
+      "bootstrap": "pipeline"
     },
     {
       "id": "game-factory-gateway",
@@ -268,7 +275,8 @@
         "AGENTS.md"
       ],
       "handbook_page": "handbook/02-repos/game-factory-foreman.md",
-      "expects_backlink": true
+      "expects_backlink": true,
+      "bootstrap": "pipeline"
     },
     {
       "id": "secret-keeper",
@@ -290,6 +298,55 @@
       ],
       "handbook_page": "handbook/02-repos/secret-keeper.md",
       "expects_backlink": true
+    },
+    {
+      "id": "game-factory-workflows",
+      "github": "https://github.com/bsommers/game-factory-workflows",
+      "local": "game-factory-workflows",
+      "role": "pipeline",
+      "status": "active",
+      "visibility": "private",
+      "summary": "Define 3D asset workflows and edit them in Studio.",
+      "docs": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "handbook_page": "handbook/02-repos/game-factory-workflows.md",
+      "expects_backlink": true,
+      "bootstrap": "pipeline"
+    },
+    {
+      "id": "tripo3d-build-subsys",
+      "github": "https://github.com/bsommers/tripo3d-build-subsys",
+      "local": "tripo3d-build-subsys",
+      "role": "game-tool",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Prepare 3D model manifests and hash requests.",
+      "docs": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "handbook_page": "handbook/02-repos/tripo3d-build-subsys.md",
+      "expects_backlink": true,
+      "bootstrap": "3d",
+      "alias": "tripo3d"
+    },
+    {
+      "id": "blender-swarm-kit",
+      "github": "https://github.com/bsommers/blender-swarm-kit",
+      "local": "blender-swarm-kit",
+      "role": "game-tool",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Inspect meshes and rendered references before game import.",
+      "docs": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "handbook_page": "handbook/02-repos/blender-swarm-kit.md",
+      "expects_backlink": true,
+      "bootstrap": "3d"
     }
   ]
 }

@@ -4,12 +4,12 @@
 
 | | |
 |---|---|
-| GitHub | not on GitHub yet |
+| GitHub | [bsommers/game-pipeline](https://github.com/bsommers/game-pipeline) |
 | Local sibling | `game-pipeline` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `game-pipeline` |
 | Role | pipeline |
 | Status | active (as of 2026-12-20) |
-| Visibility | unpublished |
+| Visibility | private |
 | Owner persona | machinist (see [05](../05-agents-and-sessions.md#personas)) |
 | Checkpoint | `docs/CHECKPOINT.md`, plus `docs/LEARNINGS.md`. |
 
@@ -21,7 +21,7 @@ Manifest `schema_version: 1`; stage ids match `^[a-z][a-z0-9_]{0,63}$`; inputs w
 
 ## Status
 
-- Python (uv) project, branch `master` at `71d7eb7`, clean tree. **Local only: no GitHub remote yet.** The catalog records `github: null`.
+- Python (uv) project on the private GitHub repository, branch `main`.
 - Plan statuses `CACHED|STALE|PENDING|BLOCKED|DISABLED`; run outcomes `BUILT|FAILED|SKIPPED|SKIPPED_BUDGET`; modes `fake|offline|real`.
 
 ## CLI and entry points
@@ -53,7 +53,7 @@ _These links start working once the repo is pushed._
 
 ## Handbook notes
 
-Publishing this repo is an open decision; the handbook page and catalog need updating when it is pushed.
+Cloning requires access to the private repository.
 
 ---
 Back to the [repo index](README.md) · [catalog entry](../../catalog/repos.json) · [ecosystem map](../01-ecosystem-map.md)

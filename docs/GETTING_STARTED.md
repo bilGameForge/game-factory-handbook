@@ -25,7 +25,7 @@ Expected: the unit tests pass, then `sync-check` runs in report-only mode and en
 
 ```text
 Game Factory Handbook sync-check (report-only)
-catalog: 16 repos, 16 present locally
+catalog: 19 repos, 19 present locally
 ...
 links: 350 checked in 46 files, 0 broken
 refresh-after markers: 0

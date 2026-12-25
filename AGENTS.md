@@ -2,6 +2,10 @@
 
 This repo is the central documentation for the game-factory ecosystem. Plain Markdown, generated diagrams-as-code figures (Mermaid only for small flows), no build step. Start at [README.md](README.md).
 
+## Workspace discovery
+
+Read [the bootstrap guide](bootstrap/README.md). Start with `node scripts/bootstrap.mjs list --json`, then check selected groups with `status --json`. Inspect problems before any sync. Only clone or update requested checkouts. Maintain peer instructions in the corresponding repositories and check both files with `docs`.
+
 ## Working in this repo
 
 - `npm test` runs the checker's unit tests; `npm run verify` = tests + `node scripts/sync-check.mjs --report-only`. Run it before finishing; it must be green.

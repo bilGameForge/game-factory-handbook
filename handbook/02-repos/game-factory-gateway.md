@@ -1,5 +1,7 @@
 # game-factory-gateway
 
+[Console handoff](../10-factory-console.md) — Exposes game-factory.design.validate as a read-only call.
+
 > Pipeline manager: an API gateway / service mesh for factory subsystems with policy, normalised envelopes and FLX events.
 
 | | |

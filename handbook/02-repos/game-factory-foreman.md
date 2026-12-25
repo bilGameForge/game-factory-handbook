@@ -1,5 +1,7 @@
 # game-factory-foreman
 
+[Console handoff](../10-factory-console.md) — Pairs Designer acceptance with Foreman task and target checks.
+
 > Personas, machinery catalog and the central register of operations, pitfalls, learnings and decisions as FLX records.
 
 | | |

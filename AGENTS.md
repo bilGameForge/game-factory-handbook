@@ -8,6 +8,8 @@ This repo is the central documentation for the game-factory ecosystem. Plain Mar
 
 This handbook leads the ecosystem. Read [Coordination](handbook/07-conventions.md#coordination): tools, [game-skills](https://github.com/bilGameForge/game-skills) and these pages change together, whether a human or an agent makes the change. When you record a change to a repo here, check whether a skill describes it.
 
+Read [Factory Console](handbook/10-factory-console.md) for design, build monitoring and platform handoffs. Keep inventories outside public docs.
+
 ## Working in this repo
 
 - `npm test` runs the checker's unit tests; `npm run verify` = tests + `node scripts/sync-check.mjs --report-only`. Run it before finishing; it must be green.

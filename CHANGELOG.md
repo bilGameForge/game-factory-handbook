@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Add the Factory Console guide, planning vocabulary and target handoffs.
 
 ### Docs
 

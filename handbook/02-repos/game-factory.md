@@ -1,6 +1,6 @@
 # game-factory
 
-[Console handoff](../10-factory-console.md) — Hosts bin/gf, the project design validator, platform checks and the read-only console.
+[Console handoff](../10-factory-console.md) — Hosts bin/gf, the project design validator, platform checks and the console with optional authenticated controls.
 
 > Capability registry, CLI/HTTP/MCP surfaces, kits, skills and the web/Godot scaffolds every game is built from.
 

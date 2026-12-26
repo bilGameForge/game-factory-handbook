@@ -68,3 +68,9 @@ After reading the handbook, use the [Factory bootstrap guide](https://github.com
 - Use `bgf ./game` or `bgf OWNER/REPO` for an existing game. Check the source path with `--status`. GitHub checkouts are cached snapshots.
 - Open the printed loopback URL. Assets watches source metadata and Pipeline reads FLX. Private planning edits stay separate. Coordinate with the active owner before reconciling changes. Dispatch is limited to offline validation by default.
 - Use `bgf new ./game "Title"` only for a new local repo. Add `--godot` to select Godot. Fill in the game plan, spec and asset provenance before assigning work.
+
+## Reading flows and activity
+
+Choose Flow map to trace task prerequisites, level exits and story branches. Click a node for details, drag to rearrange the browser layout and use Play to preview a route. A chapter or proposed milestone is planning evidence. Playback never executes work.
+
+Pipeline distinguishes source FLX, file observations, local worker dispatch and explicit agent reports. The observer writes its own FLX in the private plan workspace. An agent using the same workspace can run `bgf GAME --report task.art --state running` and report the actual outcome with succeeded, blocked, cancelled or failed. Use a stable task ID. Never mark work complete based on file timestamps. See the [console guide](https://github.com/bilGameForge/game-factory/blob/main/docs/CONSOLE.md#flow-map-and-reporting).

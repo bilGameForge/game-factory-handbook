@@ -35,6 +35,7 @@ It was extracted from the KASEKRIEG: RAT OPS game and grows by the rule "save to
 - `bin/factory capabilities --json` lists everything; `bin/factory call <capability> '<json>' --json` calls one.
 - `factory new <dir> "<Title>" [--web] [--with kits=art,character]` scaffolds a game; `factory sync <dir>` refreshes its tooling.
 - `factory guide route "<goal>"` ranks skills, capabilities, kits and next commands; `factory serve --port N`; `factory mcp`.
+- `levelforge.*` (tool `tools/level-forge.mjs`, skill `level-forge`): make, check and approve levels for any 2D side-view game. The game supplies one adapter; code and the game's own bots decide if a level is playable, and only a person approves it. See [Level forge](https://github.com/bilGameForge/game-factory/blob/HEAD/docs/LEVEL-FORGE.md).
 - `web.sprites` (tool `tools/web/sprites.mjs`): contact sheet and checks SPEC, EMPTY, OPAQUE, MARGIN, PALETTE, CONTRAST.
 
 ## Key docs

@@ -3,11 +3,11 @@
 Use Node 20+ and Git. From a directory for tool checkouts, clone the handbook once. Skip the first command if it is already present.
 
 ```sh
-git clone --branch docs/game-bootstrap https://github.com/bilGameForge/game-factory-handbook.git
+git clone https://github.com/bilGameForge/game-factory-handbook.git
 cd game-factory-handbook
 node scripts/bootstrap.mjs list
 node scripts/bootstrap.mjs status --group core --group audio
-node scripts/bootstrap.mjs sync --branch docs/game-bootstrap --group core --group audio
+node scripts/bootstrap.mjs sync --group core --group audio
 node scripts/bootstrap.mjs status --group core --group audio --json
 ```
 
@@ -22,10 +22,10 @@ A missing checkout on the first status run is expected. Check the paths before s
 
 ## Recreate the shared tool workspace
 
-From this handbook branch, run the following to clone all ten peers with their matching bootstrap instructions. Private repositories require access. Existing checkouts keep their current branches and edits.
+From the handbook directory, run the following to clone all ten peers with their matching bootstrap instructions. Private repositories require access. Existing checkouts keep their current branches and edits.
 
 ```sh
-node scripts/bootstrap.mjs sync --branch docs/game-bootstrap --group core --group pipeline --group audio --group 3d
+node scripts/bootstrap.mjs sync --group core --group pipeline --group audio --group 3d
 node scripts/bootstrap.mjs docs
 node scripts/sync-check.mjs
 ```

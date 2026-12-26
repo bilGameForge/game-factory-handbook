@@ -1,10 +1,12 @@
 # game-factory-lines
 
+[Console handoff](../10-factory-console.md) — Maps the console design vocabulary to FLX and supplies pipeline adapters.
+
 > Owns FLX (Factory Line eXchange): vocab packs, factory graph, events, records, game model, validator and the factory-line visualizer.
 
 | | |
 |---|---|
-| GitHub | [bsommers/game-factory-lines](https://github.com/bsommers/game-factory-lines) (public, pushed 2026-12-20) |
+| GitHub | [bilGameForge/game-factory-lines](https://github.com/bilGameForge/game-factory-lines) (public, pushed 2026-12-20) |
 | Local sibling | `game-factory-lines` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `game-factory-lines` |
 | Role | format |
@@ -35,9 +37,9 @@ Seven document kinds: `flx.vocab`, `flx.factory`, `flx.event`, `flx.record`, `fl
 
 Start with the README, then `SPEC/README.md` (reading order; normative document formats are in `SPEC/02-flx-format.md`).
 
-- [`README.md`](https://github.com/bsommers/game-factory-lines/blob/HEAD/README.md)
-- [`SPEC/README.md`](https://github.com/bsommers/game-factory-lines/blob/HEAD/SPEC/README.md)
-- [`AGENTS.md`](https://github.com/bsommers/game-factory-lines/blob/HEAD/AGENTS.md)
+- [`README.md`](https://github.com/bilGameForge/game-factory-lines/blob/HEAD/README.md)
+- [`SPEC/README.md`](https://github.com/bilGameForge/game-factory-lines/blob/HEAD/SPEC/README.md)
+- [`AGENTS.md`](https://github.com/bilGameForge/game-factory-lines/blob/HEAD/AGENTS.md)
 
 _These links start working once the repo is pushed._
 

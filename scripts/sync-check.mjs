@@ -11,7 +11,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-export const HANDBOOK_URL = 'https://github.com/bsommers/game-factory-handbook';
+export const HANDBOOK_URL = 'https://github.com/bilGameForge/game-factory-handbook';
 export const ROLES = ['hub', 'game', 'game-tool', 'pipeline', 'audio', 'assets', 'tracking', 'ontology', 'format', 'gateway', 'foreman', 'security'];
 export const STATUSES = ['active', 'released', 'building', 'planned', 'archived'];
 export const VISIBILITIES = ['public', 'private', 'unpublished'];

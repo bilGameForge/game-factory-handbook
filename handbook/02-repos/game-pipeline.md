@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| GitHub | [bsommers/game-pipeline](https://github.com/bsommers/game-pipeline) |
+| GitHub | [bilGameForge/game-pipeline](https://github.com/bilGameForge/game-pipeline) |
 | Local sibling | `game-pipeline` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `game-pipeline` |
 | Role | pipeline |

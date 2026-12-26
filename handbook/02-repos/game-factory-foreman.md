@@ -1,10 +1,12 @@
 # game-factory-foreman
 
+[Console handoff](../10-factory-console.md) — Pairs Designer acceptance with Foreman task and target checks.
+
 > Personas, machinery catalog and the central register of operations, pitfalls, learnings and decisions as FLX records.
 
 | | |
 |---|---|
-| GitHub | [bsommers/game-factory-foreman](https://github.com/bsommers/game-factory-foreman) (public, pushed 2026-12-20) |
+| GitHub | [bilGameForge/game-factory-foreman](https://github.com/bilGameForge/game-factory-foreman) (public, pushed 2026-12-20) |
 | Local sibling | `game-factory-foreman` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `game-factory-foreman` |
 | Role | foreman |
@@ -35,9 +37,9 @@ Six personas: **foreman** (runs the floor, dispatches work, enforces gates, logs
 
 Start with the README, then `SPEC/README.md`; the record shape is in `SPEC/04-register.md`.
 
-- [`README.md`](https://github.com/bsommers/game-factory-foreman/blob/HEAD/README.md)
-- [`SPEC/README.md`](https://github.com/bsommers/game-factory-foreman/blob/HEAD/SPEC/README.md)
-- [`AGENTS.md`](https://github.com/bsommers/game-factory-foreman/blob/HEAD/AGENTS.md)
+- [`README.md`](https://github.com/bilGameForge/game-factory-foreman/blob/HEAD/README.md)
+- [`SPEC/README.md`](https://github.com/bilGameForge/game-factory-foreman/blob/HEAD/SPEC/README.md)
+- [`AGENTS.md`](https://github.com/bilGameForge/game-factory-foreman/blob/HEAD/AGENTS.md)
 
 _These links start working once the repo is pushed._
 

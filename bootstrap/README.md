@@ -3,7 +3,7 @@
 Use Node 20+ and Git. From a directory for tool checkouts, clone the handbook once. Skip the first command if it is already present.
 
 ```sh
-git clone https://github.com/bsommers/game-factory-handbook.git
+git clone --branch docs/game-bootstrap https://github.com/bilGameForge/game-factory-handbook.git
 cd game-factory-handbook
 node scripts/bootstrap.mjs list
 node scripts/bootstrap.mjs status --group core --group audio
@@ -15,7 +15,7 @@ A missing checkout on the first status run is expected. Check the paths before s
 
 | Select | Where to start |
 |---|---|
-| `--group core` | In [game-factory](../handbook/02-repos/game-factory.md), run `scripts/bootstrap.sh --json` then `bin/factory guide route "Godot 4 side-scroller with existing sprites" --json`. Keep source art separate and scaffold only into an unused directory. |
+| `--group core` | In [game-factory](../handbook/02-repos/game-factory.md), run `scripts/bootstrap.sh --json` then `bin/factory guide route "Godot 4 side-scroller with existing sprites" --json`. See [game-skills](../handbook/02-repos/game-skills.md) for installation by harness. Keep source art separate and scaffold only into an unused directory. |
 | `--group audio` | Preview sound plans in [audio-build-subsys](../handbook/02-repos/audio-build-subsys.md). Test loops and Godot integration in [ai-audio-pipeline](../handbook/02-repos/ai-audio-pipeline.md) with ffmpeg available. |
 | `--group 3d` | Prepare requests in [Tripo](../handbook/02-repos/tripo3d-build-subsys.md) and inspect meshes with [Blender](../handbook/02-repos/blender-swarm-kit.md). |
 | `--group pipeline` | [Lines](../handbook/02-repos/game-factory-lines.md) validates FLX. [Foreman](../handbook/02-repos/game-factory-foreman.md) records decisions. [Workflows](../handbook/02-repos/game-factory-workflows.md) defines 3D workflows. [Game Pipeline](../handbook/02-repos/game-pipeline.md) validates and builds supported manifests. The last two require private access. |

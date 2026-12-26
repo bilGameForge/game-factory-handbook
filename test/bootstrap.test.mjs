@@ -28,7 +28,7 @@ test('offline clone, idempotence, origin checks, updates and documentation', t =
   const source = path.join(root, 'source');
   const id = 'game-factory';
   const target = path.join(root, id);
-  const url = 'https://github.com/bsommers/' + id + '.git';
+  const url = 'https://github.com/bilGameForge/' + id + '.git';
   const env = { ...process.env, GIT_ALLOW_PROTOCOL: 'file', GIT_CONFIG_COUNT: '1',
     GIT_CONFIG_KEY_0: 'url.' + source + '.insteadOf', GIT_CONFIG_VALUE_0: url };
   const git = (cwd, ...args) => execFileSync('git', ['-c','user.name=Test','-c','user.email=test@example.invalid',

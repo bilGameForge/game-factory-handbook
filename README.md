@@ -2,7 +2,9 @@
 
 # Game Factory Handbook
 
-> The central documentation for the whole **game-factory ecosystem**: the 19 repos that build games with a swarm of AI agents, the format they share to track their work (FLX), the personas that run the floor, and the conventions that keep it consistent.
+> **Start here.** This handbook is the bootstrap repository for every game using bilGameForge tooling. Read the [overview](README.md) and [agent instructions](AGENTS.md), then use the [catalog](catalog/repos.json) to choose tools before following their local setup steps.
+
+> The central documentation for the whole **game-factory ecosystem**: the 21 repos that build games with a swarm of AI agents, the format they share to track their work (FLX), the personas that run the floor, and the conventions that keep it consistent.
 
 Plain Markdown plus diagrams-as-code figures. GitHub renders everything; reading needs no build step. A machine-readable [catalog](catalog/repos.json) lists every repo, the zero-dependency `scripts/sync-check.mjs` verifies the links in both directions, and [AGENTS.md](AGENTS.md) tells agents in any repo to update the handbook when something that matters changes. See [Maintenance](handbook/09-maintenance.md).
 
@@ -13,6 +15,8 @@ Plain Markdown plus diagrams-as-code figures. GitHub renders everything; reading
 ## Getting Started
 
 Use the [workspace bootstrap](bootstrap/README.md) to find tools, check local revisions and clone selected repositories. Start offline with `node scripts/bootstrap.mjs list`.
+
+For cross-game character and asset indexing, see [Game Universe](handbook/02-repos/game-universe.md).
 
 ```bash
 node --version                      # v20 or newer
@@ -61,6 +65,7 @@ Sibling repos: see the catalog or the [repo index](handbook/02-repos/README.md).
 | [07 Conventions](handbook/07-conventions.md) | Envelope, exit codes, `--json`, zero-dependency, `SPEC/` layout, hygiene rules |
 | [08 Glossary](handbook/08-glossary.md) | Terms and acronyms |
 | [09 Maintenance](handbook/09-maintenance.md) | How the handbook stays in sync with the repos |
+| [10 Factory Console](handbook/10-factory-console.md) | Plan story and gameplay, monitor FLX and verify platform builds |
 
 ## Reports
 
@@ -76,7 +81,7 @@ The authoritative list is [catalog/repos.json](catalog/repos.json); each has a p
 |---|---|
 | 3D tools and workflows | [tripo3d-build-subsys](handbook/02-repos/tripo3d-build-subsys.md), [blender-swarm-kit](handbook/02-repos/blender-swarm-kit.md), [game-factory-workflows](handbook/02-repos/game-factory-workflows.md) |
 | Games | [shinobi-rx](handbook/02-repos/shinobi-rx.md), [pallet-runner](handbook/02-repos/pallet-runner.md), [pixel-shinobi-rx](handbook/02-repos/pixel-shinobi-rx.md) |
-| Factory core and pipelines | [game-factory](handbook/02-repos/game-factory.md), [game-pipeline](handbook/02-repos/game-pipeline.md), [audio-build-subsys](handbook/02-repos/audio-build-subsys.md), [ai-audio-pipeline](handbook/02-repos/ai-audio-pipeline.md), [shinobi-rx-assets](handbook/02-repos/shinobi-rx-assets.md) |
+| Factory core and pipelines | [game-factory](handbook/02-repos/game-factory.md), [game-skills](handbook/02-repos/game-skills.md), [game-pipeline](handbook/02-repos/game-pipeline.md), [audio-build-subsys](handbook/02-repos/audio-build-subsys.md), [ai-audio-pipeline](handbook/02-repos/ai-audio-pipeline.md), [shinobi-rx-assets](handbook/02-repos/shinobi-rx-assets.md) |
 | FLX layer (new) | [game-factory-lines](handbook/02-repos/game-factory-lines.md), [game-factory-gateway](handbook/02-repos/game-factory-gateway.md), [game-factory-foreman](handbook/02-repos/game-factory-foreman.md) |
 | Tracking | [gantt-swarm-tracker](handbook/02-repos/gantt-swarm-tracker.md), [plane-sync](handbook/02-repos/plane-sync.md) |
 | Ontology tooling | [ontology-graph-visualizer](handbook/02-repos/ontology-graph-visualizer.md), [ontologic](handbook/02-repos/ontologic.md) |

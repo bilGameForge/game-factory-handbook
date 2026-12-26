@@ -48,7 +48,7 @@ GAP_X, GAP_Y = 120, 70
 PAD, HEAD = 30, 44
 COLW = 2 * W + GAP_X + 2 * PAD
 COL_GAP = 130
-ROW_H = 2 * H + GAP_Y + HEAD + 2 * PAD
+ROW_H = 3 * H + 2 * GAP_Y + HEAD + 2 * PAD
 
 
 def diagram() -> Diagram:

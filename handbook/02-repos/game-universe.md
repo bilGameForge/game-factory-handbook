@@ -1,0 +1,10 @@
+# Game Universe
+
+[Game Universe](https://github.com/bilGameForge/game-universe) is a public game tool for building private cross-game libraries. Clone it beside Factory and this handbook. Use Python 3.10+ and the [graph guide](https://github.com/bilGameForge/game-universe/blob/main/docs/GRAPH.md).
+
+1. Use `bgf universe init` to start empty, or supply repeated `--root PATH` and `--import FILE` options at initialization. The standalone command is `./universe`.
+2. Use `bgf universe add --game PATH --library PATH` for explicit sources. Keep the collection outside the indexed games. Game checkouts are read-only.
+3. Open `bgf universe serve` on a trusted machine. Follow character, genre, story and asset links. Download proposals as notes. Review provenance and usage rights before sharing.
+4. Record decisions in the collection's curation.json, then run `bgf universe refresh` and `bgf universe check`. Coordinate any changes to the game's own plan with its owner through the [console](../10-factory-console.md).
+
+The [vocabulary](https://github.com/bilGameForge/game-universe/blob/main/src/ontology.json) extends Factory concepts with cross-project links. Never commit local collections to the tooling repository.

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| GitHub | [bsommers/ai-audio-pipeline](https://github.com/bsommers/ai-audio-pipeline) |
+| GitHub | [bilGameForge/ai-audio-pipeline](https://github.com/bilGameForge/ai-audio-pipeline) |
 | Local sibling | `ai-audio-pipeline` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `ai-audio-pipeline` |
 | Role | audio |
@@ -33,10 +33,10 @@ This is the repo the user calls "ai-audio-subsys". All nine capabilities live on
 
 See the README features list, `docs/architecture.md` and `docs/running.md`.
 
-- [`README.md`](https://github.com/bsommers/ai-audio-pipeline/blob/HEAD/README.md)
-- [`AGENTS.md`](https://github.com/bsommers/ai-audio-pipeline/blob/HEAD/AGENTS.md)
-- [`docs/architecture.md`](https://github.com/bsommers/ai-audio-pipeline/blob/HEAD/docs/architecture.md)
-- [`docs/running.md`](https://github.com/bsommers/ai-audio-pipeline/blob/HEAD/docs/running.md)
+- [`README.md`](https://github.com/bilGameForge/ai-audio-pipeline/blob/HEAD/README.md)
+- [`AGENTS.md`](https://github.com/bilGameForge/ai-audio-pipeline/blob/HEAD/AGENTS.md)
+- [`docs/architecture.md`](https://github.com/bilGameForge/ai-audio-pipeline/blob/HEAD/docs/architecture.md)
+- [`docs/running.md`](https://github.com/bilGameForge/ai-audio-pipeline/blob/HEAD/docs/running.md)
 
 ## Integration points
 

@@ -1,11 +1,28 @@
 {
   "schema": 1,
-  "handbook": "https://github.com/bsommers/game-factory-handbook",
+  "handbook": "https://github.com/bilGameForge/game-factory-handbook",
   "note": "local paths are relative to HANDBOOK_SRC_ROOT (default: the parent directory of the handbook checkout). github is null when the repo is not on GitHub. published:false means the repo exists locally with commits but has not been pushed yet; the github URL is then the planned name. verified records the HEAD and test result last checked by the handbook.",
   "repos": [
     {
+      "id": "game-universe",
+      "github": "https://github.com/bilGameForge/game-universe",
+      "local": "game-universe",
+      "role": "game-tool",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Local reading room and cross-game graph for characters, stories, genres and asset libraries.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "docs/GRAPH.md",
+        "src/ontology.json"
+      ],
+      "handbook_page": "handbook/02-repos/game-universe.md",
+      "expects_backlink": true
+    },
+    {
       "id": "game-factory",
-      "github": "https://github.com/bsommers/game-factory",
+      "github": "https://github.com/bilGameForge/game-factory",
       "local": "game-factory",
       "role": "game-tool",
       "status": "active",
@@ -19,7 +36,8 @@
         "docs/FACTORY-TOOLS.md",
         "docs/LEARNINGS.md",
         "docs/GUIDE.md",
-        "docs/CHECKPOINT.md"
+        "docs/CHECKPOINT.md",
+        "docs/CONSOLE.md"
       ],
       "handbook_page": "handbook/02-repos/game-factory.md",
       "expects_backlink": true,
@@ -27,7 +45,7 @@
     },
     {
       "id": "game-pipeline",
-      "github": "https://github.com/bsommers/game-pipeline",
+      "github": "https://github.com/bilGameForge/game-pipeline",
       "local": "game-pipeline",
       "role": "pipeline",
       "status": "active",
@@ -46,10 +64,10 @@
     },
     {
       "id": "audio-build-subsys",
-      "github": "https://github.com/bsommers/audio-build-subsys",
+      "github": "https://github.com/bilGameForge/audio-build-subsys",
       "local": "audio-build-subsys",
       "role": "audio",
-      "status": "active",
+      "status": "released",
       "visibility": "public",
       "summary": "Music, SFX and speech builds from a TOML manifest with cost previews, sidecar provenance and a lock file.",
       "docs": [
@@ -65,7 +83,7 @@
     },
     {
       "id": "ai-audio-pipeline",
-      "github": "https://github.com/bsommers/ai-audio-pipeline",
+      "github": "https://github.com/bilGameForge/ai-audio-pipeline",
       "local": "ai-audio-pipeline",
       "role": "audio",
       "status": "active",
@@ -110,6 +128,25 @@
         "docs/CHECKPOINT.md"
       ],
       "handbook_page": "handbook/02-repos/plane-sync.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "game-skills",
+      "bootstrap": "core",
+      "github": "https://github.com/bilGameForge/game-skills",
+      "local": "game-skills",
+      "role": "game-tool",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Game factory and game development skills for Claude Code, Codex, Antigravity and Cursor / Grok Build.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "docs/CATALOG.md",
+        "docs/PLAN.md",
+        "skills/production/factory-console/SKILL.md"
+      ],
+      "handbook_page": "handbook/02-repos/game-skills.md",
       "expects_backlink": true
     },
     {
@@ -212,7 +249,7 @@
     },
     {
       "id": "game-factory-lines",
-      "github": "https://github.com/bsommers/game-factory-lines",
+      "github": "https://github.com/bilGameForge/game-factory-lines",
       "local": "game-factory-lines",
       "role": "format",
       "status": "active",
@@ -227,7 +264,8 @@
       "docs": [
         "README.md",
         "SPEC/README.md",
-        "AGENTS.md"
+        "AGENTS.md",
+        "SPEC/09-integration.md"
       ],
       "handbook_page": "handbook/02-repos/game-factory-lines.md",
       "expects_backlink": true,
@@ -235,7 +273,7 @@
     },
     {
       "id": "game-factory-gateway",
-      "github": "https://github.com/bsommers/game-factory-gateway",
+      "github": "https://github.com/bilGameForge/game-factory-gateway",
       "local": "game-factory-gateway",
       "role": "gateway",
       "status": "active",
@@ -250,14 +288,15 @@
       "docs": [
         "README.md",
         "SPEC/README.md",
-        "AGENTS.md"
+        "AGENTS.md",
+        "services/game-factory.service.json"
       ],
       "handbook_page": "handbook/02-repos/game-factory-gateway.md",
       "expects_backlink": true
     },
     {
       "id": "game-factory-foreman",
-      "github": "https://github.com/bsommers/game-factory-foreman",
+      "github": "https://github.com/bilGameForge/game-factory-foreman",
       "local": "game-factory-foreman",
       "role": "foreman",
       "status": "active",
@@ -272,7 +311,8 @@
       "docs": [
         "README.md",
         "SPEC/README.md",
-        "AGENTS.md"
+        "AGENTS.md",
+        "personas/designer.md"
       ],
       "handbook_page": "handbook/02-repos/game-factory-foreman.md",
       "expects_backlink": true,
@@ -301,7 +341,7 @@
     },
     {
       "id": "game-factory-workflows",
-      "github": "https://github.com/bsommers/game-factory-workflows",
+      "github": "https://github.com/bilGameForge/game-factory-workflows",
       "local": "game-factory-workflows",
       "role": "pipeline",
       "status": "active",
@@ -317,7 +357,7 @@
     },
     {
       "id": "tripo3d-build-subsys",
-      "github": "https://github.com/bsommers/tripo3d-build-subsys",
+      "github": "https://github.com/bilGameForge/tripo3d-build-subsys",
       "local": "tripo3d-build-subsys",
       "role": "game-tool",
       "status": "active",
@@ -334,7 +374,7 @@
     },
     {
       "id": "blender-swarm-kit",
-      "github": "https://github.com/bsommers/blender-swarm-kit",
+      "github": "https://github.com/bilGameForge/blender-swarm-kit",
       "local": "blender-swarm-kit",
       "role": "game-tool",
       "status": "active",

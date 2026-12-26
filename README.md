@@ -4,7 +4,7 @@
 
 > **Start here.** This handbook is the bootstrap repository for every game using bilGameForge tooling. Read the [overview](README.md) and [agent instructions](AGENTS.md), then use the [catalog](catalog/repos.json) to choose tools before following their local setup steps.
 
-> The central documentation for the whole **game-factory ecosystem**: the 17 repos that build games with a swarm of AI agents, the format they share to track their work (FLX), the personas that run the floor, and the conventions that keep it consistent.
+> The central documentation for the whole **game-factory ecosystem**: the 18 repos that build games with a swarm of AI agents, the format they share to track their work (FLX), the personas that run the floor, and the conventions that keep it consistent.
 
 Plain Markdown plus diagrams-as-code figures. GitHub renders everything; reading needs no build step. A machine-readable [catalog](catalog/repos.json) lists every repo, the zero-dependency `scripts/sync-check.mjs` verifies the links in both directions, and [AGENTS.md](AGENTS.md) tells agents in any repo to update the handbook when something that matters changes. See [Maintenance](handbook/09-maintenance.md).
 
@@ -13,6 +13,8 @@ Plain Markdown plus diagrams-as-code figures. GitHub renders everything; reading
 *The ecosystem map is generated from `catalog/repos.json`; see the [diagram gallery](docs/diagrams/README.md).*
 
 ## Getting Started
+
+For cross-game character and asset indexing, see [Game Universe](handbook/02-repos/game-universe.md).
 
 ```bash
 node --version                      # v20 or newer

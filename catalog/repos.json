@@ -4,6 +4,23 @@
   "note": "local paths are relative to HANDBOOK_SRC_ROOT (default: the parent directory of the handbook checkout). github is null when the repo is not on GitHub. published:false means the repo exists locally with commits but has not been pushed yet; the github URL is then the planned name. verified records the HEAD and test result last checked by the handbook.",
   "repos": [
     {
+      "id": "game-universe",
+      "github": "https://github.com/bilGameForge/game-universe",
+      "local": "game-universe",
+      "role": "game-tool",
+      "status": "active",
+      "visibility": "public",
+      "summary": "Local reading room and cross-game graph for characters, stories, genres and asset libraries.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "docs/GRAPH.md",
+        "src/ontology.json"
+      ],
+      "handbook_page": "handbook/02-repos/game-universe.md",
+      "expects_backlink": true
+    },
+    {
       "id": "game-factory",
       "github": "https://github.com/bilGameForge/game-factory",
       "local": "game-factory",

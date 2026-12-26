@@ -19,11 +19,15 @@
 
 The toolbox. One **capability registry** (`{name, summary, inputSchema, outputSchema, handler}` returning `{ok,data,error,next}`) with four equal front doors: the `factory` CLI, an HTTP/OpenAPI/SSE server bound to 127.0.0.1, an MCP stdio server, and direct import. Generated clients exist for Go, Python and Rust.
 
-Around the registry it ships what a new game needs: scaffolds (Godot project template and a zero-dependency `--web` template), reusable **kits** (art-kit, character-kit with the humanoid rig, audio-kit, physics, combat), 53 indexed **skills**, genre guides (mystery-action-3d, fighter-2.5d, brawler-2.5d, stud open world), asset-library tooling, the swarm planner and a game-mechanics spec family (`spec/v4`: combat3d, fighter2d, locomotion3d, ai3d, boss3d, limb3d, camera3d, level3d) that the `gm` ontology points at.
+Around the registry it ships what a new game needs: scaffolds (Godot project template and a zero-dependency `--web` template), reusable **kits** (art-kit, character-kit with the humanoid rig, audio-kit, physics, combat), indexed **skills**, genre guides (isometric-builder, mystery-action-3d, fighter-2.5d, brawler-2.5d, stud open world), asset-library tooling, the swarm planner and a game-mechanics spec family (`spec/v4`: combat3d, fighter2d, locomotion3d, ai3d, boss3d, limb3d, camera3d, level3d) that the `gm` ontology points at.
 
 It also hosts the local Factory Console (`bin/gf`) and the `bin/bgf` bootstrap that opens an existing game for planning or scaffolds a new one; the [console handoff](../10-factory-console.md) explains both.
 
 It was extracted from the KASEKRIEG: RAT OPS game and grows by the rule "save tooling you build for reuse".
+
+## Isometric builder preview
+
+On `feature/isometric-builder`, run `bin/factory new ../sound "Reed Sound" --web --genre isometric-builder` from the factory checkout to create a turn-based settlement map in an unused directory. The [genre guide](https://github.com/bilGameForge/game-factory/blob/feature/isometric-builder/docs/GENRE-ISOMETRIC-BUILDER.md) covers replay and ontology checks.
 
 ## Status
 

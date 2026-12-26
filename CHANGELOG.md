@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Describe the level forge (`levelforge.*`) on the game-factory page.
 - Add the Factory Console guide, planning vocabulary and target handoffs.
 
 ### Docs

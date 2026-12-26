@@ -25,9 +25,9 @@ It also hosts the local Factory Console (`bin/gf`) and the `bin/bgf` bootstrap t
 
 It was extracted from the KASEKRIEG: RAT OPS game and grows by the rule "save tooling you build for reuse".
 
-## Isometric builder preview
+## Isometric builder
 
-On `feature/isometric-builder`, run `bin/factory new ../sound "Reed Sound" --web --genre isometric-builder` from the factory checkout to create a turn-based settlement map in an unused directory. The [genre guide](https://github.com/bilGameForge/game-factory/blob/feature/isometric-builder/docs/GENRE-ISOMETRIC-BUILDER.md) covers replay and ontology checks.
+Run `bin/factory new ../sound "Reed Sound" --web --genre isometric-builder` from the factory checkout to create a turn-based settlement map in an unused directory. The [genre guide](https://github.com/bilGameForge/game-factory/blob/main/docs/GENRE-ISOMETRIC-BUILDER.md) covers replay and ontology checks.
 
 ## Status
 

@@ -8,7 +8,7 @@
 | Local sibling | `audio-build-subsys` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `audio-build-subsys` |
 | Role | audio |
-| Status | active (as of 2026-12-20) |
+| Status | released (as of 2026-12-25) |
 | Visibility | public |
 | Owner persona | machinist (see [05](../05-agents-and-sessions.md#personas)) |
 | Checkpoint | `docs/CHECKPOINT.md`. |
@@ -21,7 +21,8 @@ A TOML manifest (`schema=1`) lists `[[asset]]` entries of kind `song|music|sting
 
 ## Status
 
-- Python (uv), branch `main` at `90719da`, clean tree, public, project site on GitHub Pages.
+- Released **v0.1.0** at `3ad1688` on 2026-12-25, with a [GitHub release](https://github.com/bilGameForge/audio-build-subsys/releases/tag/v0.1.0) and a changelog. No package is published; install from the tag.
+- Python (uv), branch `main`, public, [project site](https://bilgameforge.github.io/audio-build-subsys/) on GitHub Pages.
 - Budgets: `--max-cost` caps a request, a per-process call limit applies, the monthly allowance only warns; paid calls are recorded under the user data directory.
 
 ## CLI and entry points

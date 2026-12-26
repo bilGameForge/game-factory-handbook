@@ -46,7 +46,7 @@
       "github": "https://github.com/bilGameForge/audio-build-subsys",
       "local": "audio-build-subsys",
       "role": "audio",
-      "status": "active",
+      "status": "released",
       "visibility": "public",
       "summary": "Music, SFX and speech builds from a TOML manifest with cost previews, sidecar provenance and a lock file.",
       "docs": [

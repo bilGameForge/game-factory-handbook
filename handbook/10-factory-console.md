@@ -60,3 +60,11 @@ The loopback dashboard defaults to viewing. Follow the [live controls guide](htt
 | Milestone, issue and workflow drill-down | Keep private data isolated, identify inaccessible repositories and retain provenance for every blocker. |
 
 These follow-ups are design requirements from the console exploration. They are not available commands.
+
+## Start with bgf
+
+After reading the handbook, use the [Factory bootstrap guide](https://github.com/bilGameForge/game-factory/blob/main/docs/CONSOLE.md#bootstrap-with-bgf). With Node 22+ and sibling checkouts, run the Factory bin/bgf executable from your shell.
+
+- Use `bgf ./game` or `bgf OWNER/REPO` for an existing game. Check the source path with `--status`. GitHub checkouts are cached snapshots.
+- Open the printed loopback URL. Assets watches source metadata and Pipeline reads FLX. Private planning edits stay separate. Coordinate with the active owner before reconciling changes. Dispatch is limited to offline validation by default.
+- Use `bgf new ./game "Title"` only for a new local repo. Add `--godot` to select Godot. Fill in the game plan, spec and asset provenance before assigning work.

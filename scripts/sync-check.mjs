@@ -79,6 +79,10 @@ export function validateCatalog(cat) {
     if (!Array.isArray(r.docs) || r.docs.some((d) => typeof d !== 'string' || !d || path.isAbsolute(d))) add(`${where}: "docs" must be an array of repo-relative paths`);
     if (typeof r.handbook_page !== 'string' || !/^handbook\/02-repos\/[A-Za-z0-9._-]+\.md$/.test(r.handbook_page)) add(`${where}: "handbook_page" must be handbook/02-repos/<name>.md`);
     if (typeof r.expects_backlink !== 'boolean') add(`${where}: "expects_backlink" must be boolean`);
+    for (const field of ['bootstrap', 'alias']) {
+      if (r[field] !== undefined && (typeof r[field] !== 'string' || !/^[a-z0-9][a-z0-9_-]*$/.test(r[field])))
+        add(`${where}: invalid ${field}`);
+    }
     if (r.published !== undefined && typeof r.published !== 'boolean') add(`${where}: "published" must be boolean when present`);
     if (r.verified !== undefined) {
       const v = r.verified;

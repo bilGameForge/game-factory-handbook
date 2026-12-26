@@ -4,7 +4,7 @@
 
 | Symptom | Cause and fix |
 |---|---|
-| `catalog: 16 repos, 0 present locally` | Your siblings are elsewhere. Set `HANDBOOK_SRC_ROOT` or pass `--src-root`. |
+| `catalog: 21 repos, 0 present locally` | Your siblings are elsewhere. Set `HANDBOOK_SRC_ROOT` or pass `--src-root`. |
 | `README has no backlink` | The repo has not adopted [BACKLINK.md](../BACKLINK.md). Use `--report-only` meanwhile. |
 | `broken link ... (missing anchor)` | Anchors follow GitHub slugs; check the heading text. |
 | `handbook page missing` | Create the page named by `handbook_page`. |

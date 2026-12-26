@@ -4,6 +4,10 @@
 
 This repo is the central documentation for the game-factory ecosystem. Plain Markdown, generated diagrams-as-code figures (Mermaid only for small flows), no build step. Start at [README.md](README.md).
 
+## Workspace discovery
+
+Read [the bootstrap guide](bootstrap/README.md). Start with `node scripts/bootstrap.mjs list --json`, then check selected groups with `status --json`. Inspect problems before any sync. Only clone or update requested checkouts. Maintain peer instructions in the corresponding repositories and check both files with `docs`.
+
 ## Everything stays coordinated
 
 This handbook leads the ecosystem. Read [Coordination](handbook/07-conventions.md#coordination): tools, [game-skills](https://github.com/bilGameForge/game-skills) and these pages change together, whether a human or an agent makes the change. When you record a change to a repo here, check whether a skill describes it.

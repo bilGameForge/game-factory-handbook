@@ -4,7 +4,7 @@
 
 > **Start here.** This handbook is the bootstrap repository for every game using bilGameForge tooling. Read the [overview](README.md) and [agent instructions](AGENTS.md), then use the [catalog](catalog/repos.json) to choose tools before following their local setup steps.
 
-> The central documentation for the whole **game-factory ecosystem**: the 18 repos that build games with a swarm of AI agents, the format they share to track their work (FLX), the personas that run the floor, and the conventions that keep it consistent.
+> The central documentation for the whole **game-factory ecosystem**: the 21 repos that build games with a swarm of AI agents, the format they share to track their work (FLX), the personas that run the floor, and the conventions that keep it consistent.
 
 Plain Markdown plus diagrams-as-code figures. GitHub renders everything; reading needs no build step. A machine-readable [catalog](catalog/repos.json) lists every repo, the zero-dependency `scripts/sync-check.mjs` verifies the links in both directions, and [AGENTS.md](AGENTS.md) tells agents in any repo to update the handbook when something that matters changes. See [Maintenance](handbook/09-maintenance.md).
 
@@ -13,6 +13,8 @@ Plain Markdown plus diagrams-as-code figures. GitHub renders everything; reading
 *The ecosystem map is generated from `catalog/repos.json`; see the [diagram gallery](docs/diagrams/README.md).*
 
 ## Getting Started
+
+Use the [workspace bootstrap](bootstrap/README.md) to find tools, check local revisions and clone selected repositories. Start offline with `node scripts/bootstrap.mjs list`.
 
 For cross-game character and asset indexing, see [Game Universe](handbook/02-repos/game-universe.md).
 
@@ -77,6 +79,7 @@ The authoritative list is [catalog/repos.json](catalog/repos.json); each has a p
 
 | Group | Repos |
 |---|---|
+| 3D tools and workflows | [tripo3d-build-subsys](handbook/02-repos/tripo3d-build-subsys.md), [blender-swarm-kit](handbook/02-repos/blender-swarm-kit.md), [game-factory-workflows](handbook/02-repos/game-factory-workflows.md) |
 | Games | [shinobi-rx](handbook/02-repos/shinobi-rx.md), [pallet-runner](handbook/02-repos/pallet-runner.md), [pixel-shinobi-rx](handbook/02-repos/pixel-shinobi-rx.md) |
 | Factory core and pipelines | [game-factory](handbook/02-repos/game-factory.md), [game-skills](handbook/02-repos/game-skills.md), [game-pipeline](handbook/02-repos/game-pipeline.md), [audio-build-subsys](handbook/02-repos/audio-build-subsys.md), [ai-audio-pipeline](handbook/02-repos/ai-audio-pipeline.md), [shinobi-rx-assets](handbook/02-repos/shinobi-rx-assets.md) |
 | FLX layer (new) | [game-factory-lines](handbook/02-repos/game-factory-lines.md), [game-factory-gateway](handbook/02-repos/game-factory-gateway.md), [game-factory-foreman](handbook/02-repos/game-factory-foreman.md) |

@@ -41,7 +41,7 @@ node scripts/sync-check.mjs [options]
 
 ```text
 Game Factory Handbook sync-check (report-only)
-catalog: 16 repos, 16 present locally
+catalog: 21 repos, 21 present locally
   game-factory-lines           b35cac3 2026-12-20 backlink=ok
   ...
 links: 350 checked in 46 files, 0 broken

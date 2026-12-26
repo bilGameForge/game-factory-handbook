@@ -4,7 +4,7 @@
 
 ## Problem
 
-The ecosystem is sixteen repos, each with its own README, CLI and conventions, worked on by separate agent sessions. Nobody sees the whole. Documentation that lives in one repo rots when another changes.
+The ecosystem is twenty-one repos, each with its own README, CLI and conventions, worked on by separate agent sessions. Nobody sees the whole. Documentation that lives in one repo rots when another changes.
 
 ## What the handbook does
 

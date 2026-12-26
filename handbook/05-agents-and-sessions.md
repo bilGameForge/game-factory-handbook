@@ -7,7 +7,7 @@ Most of the factory's work is done by AI coding agents (Claude Code, Cursor agen
 | Mechanism | What it is | Where |
 |---|---|---|
 | `AGENTS.md` | Short, repo-local instructions for any agent (how to drive the repo, conventions, what not to touch) | every ecosystem repo; [this handbook's](../AGENTS.md) is meant to be pasted into the others |
-| Skills | Markdown playbooks, indexed and routed by `factory guide route` | game-factory `skills/` (47 indexed) |
+| Skills | Markdown playbooks, indexed and routed by `factory guide route` | game-factory `skills/` (53 indexed) |
 | Capabilities | The same actions as typed calls over CLI, HTTP and MCP | game-factory registry |
 | Subagents | Short-lived workers launched for one task with a model tier | see model guidance below |
 | Swarm | Several agents on one project with disjoint file ownership, reporting to `.tracker/` | game-factory `swarm/`, gantt-swarm-tracker |

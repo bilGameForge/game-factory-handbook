@@ -8,7 +8,7 @@ One page per repo. Each lists purpose, status, entry points, key docs, integrati
 | [game-skills](game-skills.md) | game-tool | active | public | Game factory and game development skills for Claude Code, Codex, Antigravity and Cursor / Grok Build. |
 | [game-factory](game-factory.md) | game-tool | active | public | Capability registry, CLI/HTTP/MCP surfaces, kits, skills and the web/Godot scaffolds every game is built from. |
 | [game-pipeline](game-pipeline.md) | pipeline | active | unpublished | YAML-manifest asset pipeline: cached, cost-capped stages from reference art to models, environments, audio and video. |
-| [audio-build-subsys](audio-build-subsys.md) | audio | active | public | Music, SFX and speech builds from a TOML manifest with cost previews, sidecar provenance and a lock file. |
+| [audio-build-subsys](audio-build-subsys.md) | audio | released | public | Music, SFX and speech builds from a TOML manifest with cost previews, sidecar provenance and a lock file. |
 | [ai-audio-pipeline](ai-audio-pipeline.md) | audio | active | public | Lyria-powered game audio: stems, loop crossfades, sync verification and non-destructive Godot wiring via CLI and MCP. |
 | [gantt-swarm-tracker](gantt-swarm-tracker.md) | tracking | active | public | Zero-dependency swarm tracker: Gantt dashboard, agent cards, token and cost analytics over the .tracker/ protocol. |
 | [plane-sync](plane-sync.md) | tracking | active | private | Keeps a self-hosted Plane project-management instance in sync with git, agent and GitHub activity. |

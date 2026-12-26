@@ -13,6 +13,7 @@ const help = `Usage: node scripts/bootstrap.mjs list|status|docs|sync [options]
   sync       clone missing checkouts (requires selection)
   --repo ID, --group NAME   repeat to select a union (default: bootstrap groups)
   --src-root DIR            base for local paths (HANDBOOK_SRC_ROOT or handbook parent)
+  --branch NAME             select a branch for new clones only (default: remote HEAD)
   --ssh                     use SSH for new clones (default: HTTPS)
   --update                  fast-forward clean branches tracking origin (sync only)
   --json                    print the factory envelope
@@ -56,7 +57,8 @@ function checkout(root, repo, command, flags) {
           throw new Error('symlink in clone path');
         fs.mkdirSync(parent, { recursive: true });
       }
-      git(root, 'clone', '--', (flags.ssh ? ssh : github) + '.git', dir);
+      const selection = flags.branch ? ['--branch', flags.branch] : [];
+      git(root, 'clone', ...selection, '--', (flags.ssh ? ssh : github) + '.git', dir);
       row.cloned = true;
     }
     if (!fs.existsSync(path.join(dir, '.git')) ||
@@ -100,7 +102,7 @@ function main(argv) {
   try {
     const repeated = { type: 'string', multiple: true, default: [] };
     const { values: flags, positionals } = parseArgs({ args: argv, allowPositionals: true, options: {
-      repo: repeated, group: repeated, 'src-root': { type: 'string' }, json: { type: 'boolean' },
+      repo: repeated, group: repeated, branch: { type: 'string' }, 'src-root': { type: 'string' }, json: { type: 'boolean' },
       update: { type: 'boolean' }, ssh: { type: 'boolean' }, help: { type: 'boolean', short: 'h' },
     } });
     if (flags.help) { console.log(help); return 0; }
@@ -110,6 +112,11 @@ function main(argv) {
     const filtered = flags.repo.length || flags.group.length;
     if (command === 'sync' && !filtered) throw new Error('sync requires --repo or --group');
     if (command !== 'sync' && (flags.update || flags.ssh)) throw new Error('--update and --ssh require sync');
+    if (flags.branch !== undefined) {
+      if (command !== 'sync' || flags.update) throw new Error('--branch requires sync without --update');
+      if (!flags.branch || flags.branch.startsWith('-')) throw new Error('invalid branch');
+      git(home, 'check-ref-format', 'refs/heads/' + flags.branch);
+    }
     const catalog = JSON.parse(fs.readFileSync(path.join(home, 'catalog/repos.json')));
     const problems = validateCatalog(catalog);
     if (problems.length) throw new Error(problems.join(', '));

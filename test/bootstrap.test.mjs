@@ -19,6 +19,8 @@ test('selection is explicit for sync and validated before writes', () => {
   run(2, ['sync']);
   run(2, ['sync', '--group', 'core', '--repo', 'unknown']);
   run(2, ['status', '--update']);
+  run(2, ['sync', '--repo', 'game-factory', '--branch', '../bad']);
+  run(2, ['sync', '--group', 'core', '--branch', 'main', '--update']);
   assert.equal(run(0, ['list', '--group', 'audio', '--repo', 'ai-audio-pipeline']).length, 2);
 });
 
@@ -37,6 +39,11 @@ test('offline clone, idempotence, origin checks, updates and documentation', t =
   git(root, 'init', '-b', 'main', source);
   git(source, 'commit', '--allow-empty', '-m', 'one');
   assert.equal(check(1, 'status').problem, 'missing');
+  git(source, 'branch', 'docs/game-bootstrap');
+  const other = path.join(root, 'other');
+  run(0, ['sync', '--src-root', other, '--repo', id, '--branch', 'docs/game-bootstrap'], env);
+  run(0, ['sync', '--src-root', other, '--repo', id, '--branch', 'main'], env);
+  assert.equal(git(path.join(other, id), 'branch', '--show-current'), 'docs/game-bootstrap');
   assert.ok(check(0, 'sync').cloned);
   git(source, 'commit', '--allow-empty', '-m', 'two');
   assert.notEqual(check(0, 'sync').head, git(source, 'rev-parse', 'HEAD'));

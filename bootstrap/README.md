@@ -7,7 +7,7 @@ git clone --branch docs/game-bootstrap https://github.com/bilGameForge/game-fact
 cd game-factory-handbook
 node scripts/bootstrap.mjs list
 node scripts/bootstrap.mjs status --group core --group audio
-node scripts/bootstrap.mjs sync --group core --group audio
+node scripts/bootstrap.mjs sync --branch docs/game-bootstrap --group core --group audio
 node scripts/bootstrap.mjs status --group core --group audio --json
 ```
 
@@ -19,6 +19,18 @@ A missing checkout on the first status run is expected. Check the paths before s
 | `--group audio` | Preview sound plans in [audio-build-subsys](../handbook/02-repos/audio-build-subsys.md). Test loops and Godot integration in [ai-audio-pipeline](../handbook/02-repos/ai-audio-pipeline.md) with ffmpeg available. |
 | `--group 3d` | Prepare requests in [Tripo](../handbook/02-repos/tripo3d-build-subsys.md) and inspect meshes with [Blender](../handbook/02-repos/blender-swarm-kit.md). |
 | `--group pipeline` | [Lines](../handbook/02-repos/game-factory-lines.md) validates FLX. [Foreman](../handbook/02-repos/game-factory-foreman.md) records decisions. [Workflows](../handbook/02-repos/game-factory-workflows.md) defines 3D workflows. [Game Pipeline](../handbook/02-repos/game-pipeline.md) validates and builds supported manifests. The last two require private access. |
+
+## Recreate the shared tool workspace
+
+From this handbook branch, run the following to clone all ten peers with their matching bootstrap instructions. Private repositories require access. Existing checkouts keep their current branches and edits.
+
+```sh
+node scripts/bootstrap.mjs sync --branch docs/game-bootstrap --group core --group pipeline --group audio --group 3d
+node scripts/bootstrap.mjs docs
+node scripts/sync-check.mjs
+```
+
+Use `--branch NAME` only for new clones. Omit it to take the remote default branch. Use `--update` separately when you want to update an existing checkout.
 
 ## Commands
 

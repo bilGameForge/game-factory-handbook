@@ -45,7 +45,7 @@ _These links start working once the repo is pushed._
 
 ## Integration points
 
-- **Lines**: owns the `fm` pack (v1.2.0, with areas including gameplay), which lines has adopted; vendored FLX validator and schemas. Foreman-specific data lives under the record's `x_fm` payload because the core record schema forbids unknown top-level fields. Records are written to `register/records/<writer>.jsonl` or a repo's `.flx/records/`.
+- **Lines**: owns the `fm` pack (v1.3.0, with areas including gameplay and persona archetypes); lines bundles v1.2.0; vendored FLX validator and schemas. Foreman-specific data lives under the record's `x_fm` payload because the core record schema forbids unknown top-level fields. Records are written to `register/records/<writer>.jsonl` or a repo's `.flx/records/`.
 - **game-factory**: ingests `docs/LEARNINGS*.md`; the machinery catalog lists it and 20 other repos and games.
 - **Designer persona**: owns `.flx/game.json`; every Offense ability needs a Defense counter or a recorded Decision explaining why not; records can tag `gm:` concepts.
 - **secret-keeper**: its optional FLX records follow the same `flx.record` shape.

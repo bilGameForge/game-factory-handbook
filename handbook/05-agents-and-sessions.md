@@ -31,6 +31,8 @@ The [foreman repo](02-repos/game-factory-foreman.md) defines six personas. A per
 
 Each repo page names its owner persona.
 
+Each persona is this factory's name for a duty that every factory has, called its **archetype**: Manager is the *owner*, Designer the *director*, Foreman the *supervisor*, Machinist the *toolmaker*; Inspector and Analyst keep their names. The seventh archetype, *maker*, is the agent or tool bound to a station. A factory for another product keeps the archetypes and names its own personas. See the foreman's [persona specification](https://github.com/bilGameForge/game-factory-foreman/blob/main/SPEC/02-personas.md).
+
 ## Per-repo sessions
 
 Work is split into **one agent session per repo**, so each session has a small context, a single set of conventions and a checkpoint it owns. On 2026-12-20 the hub work was split this way, in the [Bilterm](#bilterm) terminal multiplexer (one pane per session):

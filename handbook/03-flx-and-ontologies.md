@@ -69,11 +69,12 @@ flowchart LR
 | `gp` | lines | game-pipeline node types |
 | `ab` | lines | audio-build asset kinds |
 | `aa` | lines | ai-audio commands |
-| `fm` | foreman (v1.2.0; lines adopted it) | foreman record types and taxonomies: areas including gameplay, root causes, pitfall categories, stacks, detection, outcomes, personas, machine roles |
+| `fm` | foreman (v1.3.0; lines bundles v1.2.0) | foreman record types and taxonomies: areas including gameplay, root causes, pitfall categories, stacks, detection, outcomes, persona archetypes, personas, machine roles |
 | `gw` | lines | gateway policy and service terms |
 | `gm` | lines | **game mechanics** (below) |
+| `mf` | lines | factories that make recorded music: album designs, takes, masters, listening reports, and the stations of an album forge |
 
-Packs can only **add** terms; no pack may redefine another prefix's terms. Anyone can add a pack with a new prefix. Eight packs ship in lines today; the gateway and foreman vendor pinned copies of the schemas, core and `gm` vocab and validator, and check them for drift.
+Packs can only **add** terms; no pack may redefine another prefix's terms. Anyone can add a pack with a new prefix. The core pack says nothing about games, so a factory for another product adds its own pack beside `flx`; `mf` is the first. Nine packs ship in lines today; the gateway and foreman vendor pinned copies of the schemas, core and `gm` vocab and validator, and check them for drift.
 
 ### Core event types
 

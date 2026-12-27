@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Describe the `mf` music pack (nine packs ship in lines) and the persona archetypes in the foreman.
 - game-factory page: status refreshed to main `4183bbd` (pull request #36 was still listed as open), `bin/gf` and `bin/bgf` added to the entry points, skill count 53.
 - Describe the level forge (`levelforge.*`) on the game-factory page.
 - Add the Factory Console guide, planning vocabulary and target handoffs.

@@ -8,7 +8,7 @@
 | Local sibling | `ai-audio-pipeline` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `ai-audio-pipeline` |
 | Role | audio |
-| Status | active (as of 2026-12-20) |
+| Status | active (as of 2026-12-26) |
 | Visibility | public |
 | Owner persona | machinist (see [05](../05-agents-and-sessions.md#personas)) |
 | Checkpoint | `docs/CHECKPOINT.md`. |
@@ -21,8 +21,9 @@ This is the repo the user calls "ai-audio-subsys". All nine capabilities live on
 
 ## Status
 
-- Python 3.11+, branch `main` at `a65c660`, public, docs site on GitHub Pages. The working tree had 43 uncommitted entries on 2026-12-20 (not inspected for this page).
-- Realtime backend moved to `lyria-4` on `v1beta` after Google retired the experimental realtime model on 2026-12-15.
+- Python 3.11+, branch `main`, public, docs site on [GitHub Pages](https://bilgameforge.github.io/ai-audio-pipeline/).
+- `generate-music`, `stream-realtime`, and `export-stems` support `lyria-4` via the `v1beta` Interactions API (with `models/lyria-realtime-exp` retained as a legacy alias). Each stem/realtime request returns a complete audio response that is normalized to 48 kHz 16-bit stereo PCM.
+- On macOS, FFmpeg discovery prefers `PATH` and falls back to `/opt/homebrew/bin` and `/usr/local/bin` for desktop apps launched outside a shell.
 
 ## CLI and entry points
 

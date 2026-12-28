@@ -15,6 +15,10 @@
         "README.md",
         "AGENTS.md",
         "docs/GRAPH.md",
+        "docs/VAULT.md",
+        "docs/PROVIDERS.md",
+        "docs/VIEWER.md",
+        "docs/LOCAL-MODELS.md",
         "src/ontology.json"
       ],
       "handbook_page": "handbook/02-repos/game-universe.md",

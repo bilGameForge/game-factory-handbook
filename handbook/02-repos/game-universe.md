@@ -14,3 +14,9 @@ The [vocabulary](https://github.com/bilGameForge/game-universe/blob/main/src/ont
 Start with `bgf vault index PATH` to catalog existing exports, then `bgf vault search "rigged knight"` or `bgf vault lookup --path FILE`. Review provenance and rights before reuse. `bgf vault serve` starts the local model viewer on port 8423. See the [vault guide](https://github.com/bilGameForge/game-universe/blob/main/docs/VAULT.md) for SHA-256 storage, typed character and game links and optional scheduled retrieval.
 
 Use `bgf vault scan --provider meshy` or `--provider tripo` to check the history visible to a configured API key. Switch scan to sync to download existing artifacts. Never assume an expired or unavailable job should be regenerated. Preserve original exports and keep account history and private collections outside Git.
+
+## Model reuse before spending
+
+Before paid Meshy or Tripo work, check the local vault and confirm spending authority. Configured Factory Meshy and Pipeline Tripo submissions pause on possible reuse or unavailable checks. Inspect digest prefixes with `bgf vault search PREFIX`. Recover existing jobs or reuse compatible licensed assets first. Use `BGF_VAULT_REVIEWED=1` only for a reviewed, authorized submission. Never persist it or retry automatically.
+
+Use `bgf vault studio` for Studio exports. Run `bgf vault archive` to preserve local copies and `bgf vault verify` to check integrity. The [vault dashboard](http://127.0.0.1:8423/) shows archive coverage and the last sync. See the [vault guide](https://github.com/bilGameForge/game-universe/blob/main/docs/VAULT.md) for scheduled retrieval.

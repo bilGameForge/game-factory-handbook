@@ -55,5 +55,11 @@ _These links start working once the repo is pushed._
 
 Cloning requires access to the private repository.
 
+## Model reuse before spending
+
+Before paid Meshy or Tripo work, check the local vault and confirm spending authority. Configured Factory Meshy and Pipeline Tripo submissions pause on possible reuse or unavailable checks. Inspect digest prefixes with `bgf vault search PREFIX`. Recover existing jobs or reuse compatible licensed assets first. Use `BGF_VAULT_REVIEWED=1` only for a reviewed, authorized submission. Never persist it or retry automatically.
+
+Use `bgf vault studio` for Studio exports. Run `bgf vault archive` to preserve local copies and `bgf vault verify` to check integrity. The [vault dashboard](http://127.0.0.1:8423/) shows archive coverage and the last sync. See the [vault guide](https://github.com/bilGameForge/game-universe/blob/main/docs/VAULT.md) for scheduled retrieval.
+
 ---
 Back to the [repo index](README.md) · [catalog entry](../../catalog/repos.json) · [ecosystem map](../01-ecosystem-map.md)

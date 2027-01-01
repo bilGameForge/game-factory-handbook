@@ -39,3 +39,22 @@ Use `--branch NAME` only for new clones. Omit it to take the remote default bran
 - `sync` requires a selection. It clones missing published repositories over HTTPS or with `--ssh`. Configure Git credentials first. Existing checkouts remain unchanged unless you add `--update`, which fetches the tracked origin branch and merges fast-forward only into a clean checkout. For example, run `node scripts/bootstrap.mjs sync --repo game-factory --update`. Review each target before updating.
 - Exit 0 means success, 1 indicates per-repository problems and 2 indicates bad input. Use `--json` for `{ok,data,error,next}`. Check each `data.repos` row for a problem. Successful operations persist when another repo fails. Status reports local commits only.
 - To onboard a tool, follow [the maintenance guide](../handbook/09-maintenance.md), set its catalog `bootstrap` group and add the same command to both peer documents, replacing ID in `node game-factory-handbook/scripts/bootstrap.mjs status --repo ID`. Run `node scripts/bootstrap.mjs docs --repo ID` and `npm run verify`.
+
+## Preview a read-only handoff
+
+An external planner can check whether Game Factory can run a specific task before sending a project. This example uses the existing CLI, a fixed goal and the bundled duel fixture. It needs no project files, asset library, provider account or running server.
+
+Use Node 22+ in a clean, reviewed [game-factory checkout](https://github.com/bilGameForge/game-factory/tree/8570987159725701da447304f300726c278efad1). Run from its root with a private, empty home directory and no provider credentials. Check the revision first. The example results below apply to `8570987159725701da447304f300726c278efad1`.
+
+```sh
+git rev-parse HEAD
+bin/factory capabilities --json
+bin/factory call guide.route '{"goal":"Validate combat3d simulation","limit":3}' --json
+bin/factory call combat3d.simulate '{"input":"spec/v4/examples/combat3d/duel.json","events":0}' --json
+```
+
+1. Check exit code 0, `ok: true` and `error: null` for every CLI call. In `data.capabilities`, find the two exact names above, require `risk: "read"` and compare their `inputSchema` with the agreed inputs. Stop if a capability is missing or its contract changes.
+2. Read `data.ranked` for suggestions. The fixed goal avoids asset lookup. Other goals can search a local registry. Never run suggested commands or `next` entries automatically. An integration should pass these fixed JSON arguments directly, without shell interpolation or caller-selected paths.
+3. Repeat the last command. Both runs should give `data.hash` equal to `6fedb1fe`, `data.eventCount` equal to 9 and `data.counts.hit` equal to 2. The event limit hides the event list while preserving the full simulation hash. See the [reference test](https://github.com/bilGameForge/game-factory/blob/8570987159725701da447304f300726c278efad1/test/combat3d.test.mjs).
+
+For the retrospective, record the reviewed revision, selected capability, expected and observed results, and any mismatch or follow-up test. Keep the record private. The hash checks repeatability only. A successful preview grants no permission to create a project, dispatch a build, spend credits or publish a result.

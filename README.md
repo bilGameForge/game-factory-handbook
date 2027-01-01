@@ -14,7 +14,7 @@ Plain Markdown plus diagrams-as-code figures. GitHub renders everything; reading
 
 ## Getting Started
 
-Use the [workspace bootstrap](bootstrap/README.md) to find tools, check local revisions and clone selected repositories. Start offline with `node scripts/bootstrap.mjs list`.
+Use the [workspace bootstrap](bootstrap/README.md) to find tools, check local revisions and clone selected repositories. Start offline with `node scripts/bootstrap.mjs list`. To check a connection from another build system, [preview a read-only handoff](bootstrap/README.md#preview-a-read-only-handoff).
 
 For cross-game character and asset indexing, see [Game Universe](handbook/02-repos/game-universe.md).
 

@@ -392,6 +392,52 @@
       "handbook_page": "handbook/02-repos/blender-swarm-kit.md",
       "expects_backlink": true,
       "bootstrap": "3d"
+    },
+    {
+      "id": "jesse-the-grey",
+      "github": "https://github.com/bilGameForge/jesse-the-grey",
+      "local": "../game-catalog/JesseTheGrey",
+      "role": "game",
+      "status": "active",
+      "visibility": "public",
+      "published": true,
+      "verified": {
+        "head": "c165677",
+        "tests": "11 node tests + 15 browser playtest checks, 0 fail",
+        "date": "2027-01-01"
+      },
+      "summary": "HD 16-bit Nordic action side-scroller starring Jesse (Freyja) and Colby (Torsten); playable Canvas2D runtime and Godot 4.x HD-2D asset pipeline.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "ARCHITECTURE.md",
+        "docs/GAME-PLAN.md",
+        "assets/INDEX.md"
+      ],
+      "handbook_page": "handbook/02-repos/jesse-the-grey.md",
+      "expects_backlink": true
+    },
+    {
+      "id": "nordic-pattern-generator",
+      "github": "https://github.com/bilGameForge/nordic-pattern-generator",
+      "local": "../game-catalog/nordic-pattern-generator",
+      "role": "game-tool",
+      "status": "active",
+      "visibility": "public",
+      "published": true,
+      "verified": {
+        "head": "d1450cb",
+        "tests": "45 pytest + 4 seamless + 9 browser studio checks, 0 fail",
+        "date": "2027-01-01"
+      },
+      "summary": "Deterministic 5-layer procedural Fair Isle and cable-knit seamless tile engine with .knit DSL, CLI and zero-dependency web studio.",
+      "docs": [
+        "README.md",
+        "AGENTS.md",
+        "ARCHITECTURE.md"
+      ],
+      "handbook_page": "handbook/02-repos/nordic-pattern-generator.md",
+      "expects_backlink": true
     }
   ]
 }

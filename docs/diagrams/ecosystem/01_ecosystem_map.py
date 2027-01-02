@@ -42,6 +42,7 @@ LINKS = [
     ("game-factory-lines", "ontology-graph-visualizer", "Scene IR", "dashed"),
     ("secret-keeper", "game-factory-gateway", "exec injection", "dashed"),
     ("gantt-swarm-tracker", "plane-sync", "tasks", "solid"),
+    ("nordic-pattern-generator", "jesse-the-grey", "knit tiles", "solid"),
 ]
 W, H = 210, 72
 GAP_X, GAP_Y = 120, 70

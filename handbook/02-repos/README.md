@@ -25,5 +25,7 @@ One page per repo. Each lists purpose, status, entry points, key docs, integrati
 | [game-factory-gateway](game-factory-gateway.md) | gateway | active | public | Pipeline manager: an API gateway / service mesh for factory subsystems with policy, normalised envelopes and FLX events. |
 | [game-factory-foreman](game-factory-foreman.md) | foreman | active | public | Personas, machinery catalog and the central register of operations, pitfalls, learnings and decisions as FLX records. |
 | [secret-keeper](secret-keeper.md) | security | active | private | Local-first secrets manager (skeeper) with exec injection so agents never see values; cloud backends later. Private repo. |
+| [jesse-the-grey](jesse-the-grey.md) | game | active | public | HD 16-bit Nordic action side-scroller starring Jesse (Freyja) and Colby (Torsten); playable Canvas2D runtime and Godot 4.x HD-2D asset pipeline. |
+| [nordic-pattern-generator](nordic-pattern-generator.md) | game-tool | active | public | Deterministic 5-layer procedural Fair Isle and cable-knit seamless tile engine with .knit DSL, CLI and zero-dependency web studio. |
 
 Local sibling repos not in the catalog: older games (arthurian, catxzzon, cheesemageddon, clubpharmacy, pawfall, rat-ops, dumb-bunny, super-mamsclub-fighter) appear in the foreman's machinery catalog as historical projects, and `game-factory-action-catalog` and `game-factory-pipeline-wt` are git worktrees of game-factory.

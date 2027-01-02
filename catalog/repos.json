@@ -402,9 +402,9 @@
       "visibility": "public",
       "published": true,
       "verified": {
-        "head": "c165677",
-        "tests": "11 node tests + 15 browser playtest checks, 0 fail",
-        "date": "2027-01-01"
+        "head": "9cc8a1f",
+        "tests": "11 node tests + 15 browser playtest checks + 92 verified HD assets, 0 fail",
+        "date": "2027-01-02"
       },
       "summary": "HD 16-bit Nordic action side-scroller starring Jesse (Freyja) and Colby (Torsten); playable Canvas2D runtime and Godot 4.x HD-2D asset pipeline.",
       "docs": [

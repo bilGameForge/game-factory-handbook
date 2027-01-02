@@ -8,19 +8,19 @@
 | Local sibling | `../game-catalog/JesseTheGrey` (relative to `HANDBOOK_SRC_ROOT`) |
 | Catalog id | `jesse-the-grey` |
 | Role | game |
-| Status | active (as of 2027-01-01) |
+| Status | active (as of 2027-01-02) |
 | Visibility | public |
 | Owner persona | designer (see [05](../05-agents-and-sessions.md#personas)) |
 | Checkpoint | `docs/CHECKPOINT.md` (tracked in git). |
 
 ## Purpose
 
-An HD 16-bit Nordic 2.5D action-platformer starring dilute tortie **Jesse the Grey (Freyja)** and orange tabby brawler **Colby (Torsten)**. Ships a playable zero-dependency Web Canvas2D runtime (`1280x720`, `imageSmoothingEnabled = false`, deterministic 60 Hz simulation, Web Audio Dorian synth) alongside a Godot 4.x HD-2D asset intake and sprite-slicing pipeline (`32` curated assets, `@nordic_knit_game` and `@nordic_pixel_vfx` style kits, and offline companion puddle specs).
+An HD 16-bit Nordic 2.5D action-platformer starring dilute tortie **Jesse the Grey (Freyja)** and orange tabby brawler **Colby (Torsten)**. Ships a playable zero-dependency Web Canvas2D runtime (`1280x720`, `imageSmoothingEnabled = false`, deterministic 60 Hz simulation, Web Audio Dorian synth) alongside a Godot 4.x HD-2D asset intake and sprite-slicing pipeline (`92` verified HD 16-bit runtime assets: `32` canonical intake + `60` sliced sprites, `@nordic_knit_game` and `@nordic_pixel_vfx` style kits, and offline companion puddle specs).
 
 ## Status
 
 - **4 playable Nordic stages**: Viking Longhouse (Mild) -> Winter Frost Woods -> Great Hall & Cernunnos Shrine -> 3-layer 2.5D Parallax Viking Longship Voyage to Iceland, featuring Stag Morph, 3 Cernunnos elemental puddles (Paralyzing Ice, Drowning Whirlpool, Fire Pee), hero swap, and 4 mythic enemy types.
-- Branch `main` at `c165677`, pushed (public, Apache-2.0). Evidence: `npm run verify` (`11` node tests + `15` browser playtest checks, `0` fail).
+- Branch `main` at `9cc8a1f` (2027-01-02), pushed (public, Apache-2.0). Evidence: `npm run verify` (`11` node tests + `15` browser playtest checks + `92` verified HD assets, `0` fail).
 
 ## CLI and entry points
 
